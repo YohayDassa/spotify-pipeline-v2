@@ -1,0 +1,882 @@
+[
+  {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/3tVQdUvClmAT7URs9V3rsp"
+          },
+          "href": "https://api.spotify.com/v1/artists/3tVQdUvClmAT7URs9V3rsp",
+          "id": "3tVQdUvClmAT7URs9V3rsp",
+          "name": "Wizkid",
+          "type": "artist",
+          "uri": "spotify:artist:3tVQdUvClmAT7URs9V3rsp"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/6HpMdN52TfJAwVbmkrFeBN"
+      },
+      "href": "https://api.spotify.com/v1/albums/6HpMdN52TfJAwVbmkrFeBN",
+      "id": "6HpMdN52TfJAwVbmkrFeBN",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b273b5b1023769a6bf19b14d66ab"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e02b5b1023769a6bf19b14d66ab"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d00004851b5b1023769a6bf19b14d66ab"
+        }
+      ],
+      "is_playable": true,
+      "name": "Made In Lagos",
+      "release_date": "2020-10-29",
+      "release_date_precision": "day",
+      "total_tracks": 14,
+      "type": "album",
+      "uri": "spotify:album:6HpMdN52TfJAwVbmkrFeBN"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/3tVQdUvClmAT7URs9V3rsp"
+        },
+        "href": "https://api.spotify.com/v1/artists/3tVQdUvClmAT7URs9V3rsp",
+        "id": "3tVQdUvClmAT7URs9V3rsp",
+        "name": "Wizkid",
+        "type": "artist",
+        "uri": "spotify:artist:3tVQdUvClmAT7URs9V3rsp"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/687cZJR45JO7jhk1LHIbgq"
+        },
+        "href": "https://api.spotify.com/v1/artists/687cZJR45JO7jhk1LHIbgq",
+        "id": "687cZJR45JO7jhk1LHIbgq",
+        "name": "Tems",
+        "type": "artist",
+        "uri": "spotify:artist:687cZJR45JO7jhk1LHIbgq"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 249033,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "USRC12003059"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/5FG7Tl93LdH117jEKYl3Cm"
+    },
+    "href": "https://api.spotify.com/v1/tracks/5FG7Tl93LdH117jEKYl3Cm",
+    "id": "5FG7Tl93LdH117jEKYl3Cm",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Essence (feat. Tems)",
+    "track_number": 11,
+    "type": "track",
+    "uri": "spotify:track:5FG7Tl93LdH117jEKYl3Cm",
+    "artist_country": "Nigeria"
+  },
+  {
+    "album": {
+      "album_type": "single",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/3tVQdUvClmAT7URs9V3rsp"
+          },
+          "href": "https://api.spotify.com/v1/artists/3tVQdUvClmAT7URs9V3rsp",
+          "id": "3tVQdUvClmAT7URs9V3rsp",
+          "name": "Wizkid",
+          "type": "artist",
+          "uri": "spotify:artist:3tVQdUvClmAT7URs9V3rsp"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/1Mj4mLvCC9P4b167keUsRh"
+      },
+      "href": "https://api.spotify.com/v1/albums/1Mj4mLvCC9P4b167keUsRh",
+      "id": "1Mj4mLvCC9P4b167keUsRh",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b27385adb4ee5878b60cbb592f6d"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e0285adb4ee5878b60cbb592f6d"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d0000485185adb4ee5878b60cbb592f6d"
+        }
+      ],
+      "is_playable": true,
+      "name": "Joro",
+      "release_date": "2019-09-30",
+      "release_date_precision": "day",
+      "total_tracks": 1,
+      "type": "album",
+      "uri": "spotify:album:1Mj4mLvCC9P4b167keUsRh"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/3tVQdUvClmAT7URs9V3rsp"
+        },
+        "href": "https://api.spotify.com/v1/artists/3tVQdUvClmAT7URs9V3rsp",
+        "id": "3tVQdUvClmAT7URs9V3rsp",
+        "name": "Wizkid",
+        "type": "artist",
+        "uri": "spotify:artist:3tVQdUvClmAT7URs9V3rsp"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 262736,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "USRC11901068"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/3Yt1ovsh3v3VEzRuhI1TL5"
+    },
+    "href": "https://api.spotify.com/v1/tracks/3Yt1ovsh3v3VEzRuhI1TL5",
+    "id": "3Yt1ovsh3v3VEzRuhI1TL5",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Joro",
+    "track_number": 1,
+    "type": "track",
+    "uri": "spotify:track:3Yt1ovsh3v3VEzRuhI1TL5",
+    "artist_country": "Nigeria"
+  },
+  {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
+          },
+          "href": "https://api.spotify.com/v1/artists/3TVXtAsR1Inumwj472S9r4",
+          "id": "3TVXtAsR1Inumwj472S9r4",
+          "name": "Drake",
+          "type": "artist",
+          "uri": "spotify:artist:3TVXtAsR1Inumwj472S9r4"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/40GMAhriYJRO1rsY4YdrZb"
+      },
+      "href": "https://api.spotify.com/v1/albums/40GMAhriYJRO1rsY4YdrZb",
+      "id": "40GMAhriYJRO1rsY4YdrZb",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b2739416ed64daf84936d89e671c"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e029416ed64daf84936d89e671c"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d000048519416ed64daf84936d89e671c"
+        }
+      ],
+      "is_playable": true,
+      "name": "Views",
+      "release_date": "2016-05-06",
+      "release_date_precision": "day",
+      "total_tracks": 20,
+      "type": "album",
+      "uri": "spotify:album:40GMAhriYJRO1rsY4YdrZb"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
+        },
+        "href": "https://api.spotify.com/v1/artists/3TVXtAsR1Inumwj472S9r4",
+        "id": "3TVXtAsR1Inumwj472S9r4",
+        "name": "Drake",
+        "type": "artist",
+        "uri": "spotify:artist:3TVXtAsR1Inumwj472S9r4"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/3tVQdUvClmAT7URs9V3rsp"
+        },
+        "href": "https://api.spotify.com/v1/artists/3tVQdUvClmAT7URs9V3rsp",
+        "id": "3tVQdUvClmAT7URs9V3rsp",
+        "name": "Wizkid",
+        "type": "artist",
+        "uri": "spotify:artist:3tVQdUvClmAT7URs9V3rsp"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/6TK7fjRPdy2GW2pJzNF23L"
+        },
+        "href": "https://api.spotify.com/v1/artists/6TK7fjRPdy2GW2pJzNF23L",
+        "id": "6TK7fjRPdy2GW2pJzNF23L",
+        "name": "Kyla",
+        "type": "artist",
+        "uri": "spotify:artist:6TK7fjRPdy2GW2pJzNF23L"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 173986,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "USCM51600028"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/1zi7xx7UVEFkmKfv06H8x0"
+    },
+    "href": "https://api.spotify.com/v1/tracks/1zi7xx7UVEFkmKfv06H8x0",
+    "id": "1zi7xx7UVEFkmKfv06H8x0",
+    "is_local": false,
+    "is_playable": true,
+    "name": "One Dance",
+    "track_number": 12,
+    "type": "track",
+    "uri": "spotify:track:1zi7xx7UVEFkmKfv06H8x0",
+    "artist_country": "Nigeria"
+  },
+  {
+    "album": {
+      "album_type": "single",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/3tVQdUvClmAT7URs9V3rsp"
+          },
+          "href": "https://api.spotify.com/v1/artists/3tVQdUvClmAT7URs9V3rsp",
+          "id": "3tVQdUvClmAT7URs9V3rsp",
+          "name": "Wizkid",
+          "type": "artist",
+          "uri": "spotify:artist:3tVQdUvClmAT7URs9V3rsp"
+        },
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/3a1tBryiczPAZpgoZN9Rzg"
+          },
+          "href": "https://api.spotify.com/v1/artists/3a1tBryiczPAZpgoZN9Rzg",
+          "id": "3a1tBryiczPAZpgoZN9Rzg",
+          "name": "Asake",
+          "type": "artist",
+          "uri": "spotify:artist:3a1tBryiczPAZpgoZN9Rzg"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/5X7g2w1hllfIhYhbyMSLpx"
+      },
+      "href": "https://api.spotify.com/v1/albums/5X7g2w1hllfIhYhbyMSLpx",
+      "id": "5X7g2w1hllfIhYhbyMSLpx",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b27306206895bb91710b0cad3a80"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e0206206895bb91710b0cad3a80"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d0000485106206895bb91710b0cad3a80"
+        }
+      ],
+      "is_playable": true,
+      "name": "Jogodo",
+      "release_date": "2026-01-15",
+      "release_date_precision": "day",
+      "total_tracks": 1,
+      "type": "album",
+      "uri": "spotify:album:5X7g2w1hllfIhYhbyMSLpx"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/3tVQdUvClmAT7URs9V3rsp"
+        },
+        "href": "https://api.spotify.com/v1/artists/3tVQdUvClmAT7URs9V3rsp",
+        "id": "3tVQdUvClmAT7URs9V3rsp",
+        "name": "Wizkid",
+        "type": "artist",
+        "uri": "spotify:artist:3tVQdUvClmAT7URs9V3rsp"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/3a1tBryiczPAZpgoZN9Rzg"
+        },
+        "href": "https://api.spotify.com/v1/artists/3a1tBryiczPAZpgoZN9Rzg",
+        "id": "3a1tBryiczPAZpgoZN9Rzg",
+        "name": "Asake",
+        "type": "artist",
+        "uri": "spotify:artist:3a1tBryiczPAZpgoZN9Rzg"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 188861,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "USUYG1784345"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/2njWzPDRRhsXOUhiA42e62"
+    },
+    "href": "https://api.spotify.com/v1/tracks/2njWzPDRRhsXOUhiA42e62",
+    "id": "2njWzPDRRhsXOUhiA42e62",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Jogodo",
+    "track_number": 1,
+    "type": "track",
+    "uri": "spotify:track:2njWzPDRRhsXOUhiA42e62",
+    "artist_country": "Nigeria"
+  },
+  {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/3tVQdUvClmAT7URs9V3rsp"
+          },
+          "href": "https://api.spotify.com/v1/artists/3tVQdUvClmAT7URs9V3rsp",
+          "id": "3tVQdUvClmAT7URs9V3rsp",
+          "name": "Wizkid",
+          "type": "artist",
+          "uri": "spotify:artist:3tVQdUvClmAT7URs9V3rsp"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/3K4CaKaEcLuJkJZ3lATzrq"
+      },
+      "href": "https://api.spotify.com/v1/albums/3K4CaKaEcLuJkJZ3lATzrq",
+      "id": "3K4CaKaEcLuJkJZ3lATzrq",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b273a61f778ae20718910f43c5ad"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e02a61f778ae20718910f43c5ad"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d00004851a61f778ae20718910f43c5ad"
+        }
+      ],
+      "is_playable": true,
+      "name": "Ayo",
+      "release_date": "2014-09-17",
+      "release_date_precision": "day",
+      "total_tracks": 19,
+      "type": "album",
+      "uri": "spotify:album:3K4CaKaEcLuJkJZ3lATzrq"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/3tVQdUvClmAT7URs9V3rsp"
+        },
+        "href": "https://api.spotify.com/v1/artists/3tVQdUvClmAT7URs9V3rsp",
+        "id": "3tVQdUvClmAT7URs9V3rsp",
+        "name": "Wizkid",
+        "type": "artist",
+        "uri": "spotify:artist:3tVQdUvClmAT7URs9V3rsp"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 216242,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "USHM81492540"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/1AtBzcUzKLh4BGwXhFA9K6"
+    },
+    "href": "https://api.spotify.com/v1/tracks/1AtBzcUzKLh4BGwXhFA9K6",
+    "id": "1AtBzcUzKLh4BGwXhFA9K6",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Ojuelegba",
+    "track_number": 5,
+    "type": "track",
+    "uri": "spotify:track:1AtBzcUzKLh4BGwXhFA9K6",
+    "artist_country": "Nigeria"
+  },
+  {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/3tVQdUvClmAT7URs9V3rsp"
+          },
+          "href": "https://api.spotify.com/v1/artists/3tVQdUvClmAT7URs9V3rsp",
+          "id": "3tVQdUvClmAT7URs9V3rsp",
+          "name": "Wizkid",
+          "type": "artist",
+          "uri": "spotify:artist:3tVQdUvClmAT7URs9V3rsp"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/2yUhcn7kF408KjNVuMwV2P"
+      },
+      "href": "https://api.spotify.com/v1/albums/2yUhcn7kF408KjNVuMwV2P",
+      "id": "2yUhcn7kF408KjNVuMwV2P",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b273f1756a293c520b35668dd3e6"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e02f1756a293c520b35668dd3e6"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d00004851f1756a293c520b35668dd3e6"
+        }
+      ],
+      "is_playable": true,
+      "name": "Sounds From The Other Side",
+      "release_date": "2017-07-14",
+      "release_date_precision": "day",
+      "total_tracks": 12,
+      "type": "album",
+      "uri": "spotify:album:2yUhcn7kF408KjNVuMwV2P"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/3tVQdUvClmAT7URs9V3rsp"
+        },
+        "href": "https://api.spotify.com/v1/artists/3tVQdUvClmAT7URs9V3rsp",
+        "id": "3tVQdUvClmAT7URs9V3rsp",
+        "name": "Wizkid",
+        "type": "artist",
+        "uri": "spotify:artist:3tVQdUvClmAT7URs9V3rsp"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
+        },
+        "href": "https://api.spotify.com/v1/artists/3TVXtAsR1Inumwj472S9r4",
+        "id": "3TVXtAsR1Inumwj472S9r4",
+        "name": "Drake",
+        "type": "artist",
+        "uri": "spotify:artist:3TVXtAsR1Inumwj472S9r4"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 211284,
+    "explicit": true,
+    "external_ids": {
+      "isrc": "USRC11700350"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/2zYs4BonN2ydkbrRk333SN"
+    },
+    "href": "https://api.spotify.com/v1/tracks/2zYs4BonN2ydkbrRk333SN",
+    "id": "2zYs4BonN2ydkbrRk333SN",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Come Closer (feat. Drake)",
+    "track_number": 2,
+    "type": "track",
+    "uri": "spotify:track:2zYs4BonN2ydkbrRk333SN",
+    "artist_country": "Nigeria"
+  },
+  {
+    "album": {
+      "album_type": "single",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/3tVQdUvClmAT7URs9V3rsp"
+          },
+          "href": "https://api.spotify.com/v1/artists/3tVQdUvClmAT7URs9V3rsp",
+          "id": "3tVQdUvClmAT7URs9V3rsp",
+          "name": "Wizkid",
+          "type": "artist",
+          "uri": "spotify:artist:3tVQdUvClmAT7URs9V3rsp"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/5KBalcanPNHMGSNkyE7HG2"
+      },
+      "href": "https://api.spotify.com/v1/albums/5KBalcanPNHMGSNkyE7HG2",
+      "id": "5KBalcanPNHMGSNkyE7HG2",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b2732e74362b470526cda9f124eb"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e022e74362b470526cda9f124eb"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d000048512e74362b470526cda9f124eb"
+        }
+      ],
+      "is_playable": true,
+      "name": "Fever",
+      "release_date": "2018-09-30",
+      "release_date_precision": "day",
+      "total_tracks": 1,
+      "type": "album",
+      "uri": "spotify:album:5KBalcanPNHMGSNkyE7HG2"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/3tVQdUvClmAT7URs9V3rsp"
+        },
+        "href": "https://api.spotify.com/v1/artists/3tVQdUvClmAT7URs9V3rsp",
+        "id": "3tVQdUvClmAT7URs9V3rsp",
+        "name": "Wizkid",
+        "type": "artist",
+        "uri": "spotify:artist:3tVQdUvClmAT7URs9V3rsp"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 252244,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "USRC11803307"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/5mN3xSyvCmFy1jkdA98IfS"
+    },
+    "href": "https://api.spotify.com/v1/tracks/5mN3xSyvCmFy1jkdA98IfS",
+    "id": "5mN3xSyvCmFy1jkdA98IfS",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Fever",
+    "track_number": 1,
+    "type": "track",
+    "uri": "spotify:track:5mN3xSyvCmFy1jkdA98IfS",
+    "artist_country": "Nigeria"
+  },
+  {
+    "album": {
+      "album_type": "single",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/3ZpEKRjHaHANcpk10u6Ntq"
+          },
+          "href": "https://api.spotify.com/v1/artists/3ZpEKRjHaHANcpk10u6Ntq",
+          "id": "3ZpEKRjHaHANcpk10u6Ntq",
+          "name": "Ayra Starr",
+          "type": "artist",
+          "uri": "spotify:artist:3ZpEKRjHaHANcpk10u6Ntq"
+        },
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/3tVQdUvClmAT7URs9V3rsp"
+          },
+          "href": "https://api.spotify.com/v1/artists/3tVQdUvClmAT7URs9V3rsp",
+          "id": "3tVQdUvClmAT7URs9V3rsp",
+          "name": "Wizkid",
+          "type": "artist",
+          "uri": "spotify:artist:3tVQdUvClmAT7URs9V3rsp"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/16yWMD5lpeu1DOUxApwK3V"
+      },
+      "href": "https://api.spotify.com/v1/albums/16yWMD5lpeu1DOUxApwK3V",
+      "id": "16yWMD5lpeu1DOUxApwK3V",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b2736f08cb928797a4703ebd9b94"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e026f08cb928797a4703ebd9b94"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d000048516f08cb928797a4703ebd9b94"
+        }
+      ],
+      "is_playable": true,
+      "name": "Gimme Dat",
+      "release_date": "2025-04-25",
+      "release_date_precision": "day",
+      "total_tracks": 1,
+      "type": "album",
+      "uri": "spotify:album:16yWMD5lpeu1DOUxApwK3V"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/3ZpEKRjHaHANcpk10u6Ntq"
+        },
+        "href": "https://api.spotify.com/v1/artists/3ZpEKRjHaHANcpk10u6Ntq",
+        "id": "3ZpEKRjHaHANcpk10u6Ntq",
+        "name": "Ayra Starr",
+        "type": "artist",
+        "uri": "spotify:artist:3ZpEKRjHaHANcpk10u6Ntq"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/3tVQdUvClmAT7URs9V3rsp"
+        },
+        "href": "https://api.spotify.com/v1/artists/3tVQdUvClmAT7URs9V3rsp",
+        "id": "3tVQdUvClmAT7URs9V3rsp",
+        "name": "Wizkid",
+        "type": "artist",
+        "uri": "spotify:artist:3tVQdUvClmAT7URs9V3rsp"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 225500,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "USUG12503277"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/1k51Q6GFWBbsaWlBB2gnzo"
+    },
+    "href": "https://api.spotify.com/v1/tracks/1k51Q6GFWBbsaWlBB2gnzo",
+    "id": "1k51Q6GFWBbsaWlBB2gnzo",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Gimme Dat (feat. Wizkid)",
+    "track_number": 1,
+    "type": "track",
+    "uri": "spotify:track:1k51Q6GFWBbsaWlBB2gnzo",
+    "artist_country": "Nigeria"
+  },
+  {
+    "album": {
+      "album_type": "single",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/2p1fiYHYiXz9qi0JJyxBzN"
+          },
+          "href": "https://api.spotify.com/v1/artists/2p1fiYHYiXz9qi0JJyxBzN",
+          "id": "2p1fiYHYiXz9qi0JJyxBzN",
+          "name": "Skepta",
+          "type": "artist",
+          "uri": "spotify:artist:2p1fiYHYiXz9qi0JJyxBzN"
+        },
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/3tVQdUvClmAT7URs9V3rsp"
+          },
+          "href": "https://api.spotify.com/v1/artists/3tVQdUvClmAT7URs9V3rsp",
+          "id": "3tVQdUvClmAT7URs9V3rsp",
+          "name": "Wizkid",
+          "type": "artist",
+          "uri": "spotify:artist:3tVQdUvClmAT7URs9V3rsp"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/6c2FMAZeFKi8pui6dlZqXB"
+      },
+      "href": "https://api.spotify.com/v1/albums/6c2FMAZeFKi8pui6dlZqXB",
+      "id": "6c2FMAZeFKi8pui6dlZqXB",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b2735595a4c733f6db29d4b90cb5"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e025595a4c733f6db29d4b90cb5"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d000048515595a4c733f6db29d4b90cb5"
+        }
+      ],
+      "is_playable": true,
+      "name": "Energy (Stay Far Away)",
+      "release_date": "2018-06-20",
+      "release_date_precision": "day",
+      "total_tracks": 1,
+      "type": "album",
+      "uri": "spotify:album:6c2FMAZeFKi8pui6dlZqXB"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/2p1fiYHYiXz9qi0JJyxBzN"
+        },
+        "href": "https://api.spotify.com/v1/artists/2p1fiYHYiXz9qi0JJyxBzN",
+        "id": "2p1fiYHYiXz9qi0JJyxBzN",
+        "name": "Skepta",
+        "type": "artist",
+        "uri": "spotify:artist:2p1fiYHYiXz9qi0JJyxBzN"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/3tVQdUvClmAT7URs9V3rsp"
+        },
+        "href": "https://api.spotify.com/v1/artists/3tVQdUvClmAT7URs9V3rsp",
+        "id": "3tVQdUvClmAT7URs9V3rsp",
+        "name": "Wizkid",
+        "type": "artist",
+        "uri": "spotify:artist:3tVQdUvClmAT7URs9V3rsp"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 199521,
+    "explicit": true,
+    "external_ids": {
+      "isrc": "QM4TX1885995"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/11RIJRbBfyLlJut96itSFd"
+    },
+    "href": "https://api.spotify.com/v1/tracks/11RIJRbBfyLlJut96itSFd",
+    "id": "11RIJRbBfyLlJut96itSFd",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Energy (Stay Far Away)",
+    "track_number": 1,
+    "type": "track",
+    "uri": "spotify:track:11RIJRbBfyLlJut96itSFd",
+    "artist_country": "Nigeria"
+  },
+  {
+    "album": {
+      "album_type": "single",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/3ebS2RuCq8QeLyndUDmgB5"
+          },
+          "href": "https://api.spotify.com/v1/artists/3ebS2RuCq8QeLyndUDmgB5",
+          "id": "3ebS2RuCq8QeLyndUDmgB5",
+          "name": "WizTheMc",
+          "type": "artist",
+          "uri": "spotify:artist:3ebS2RuCq8QeLyndUDmgB5"
+        },
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/2OFij1ppCwYFCOTq7vzafi"
+          },
+          "href": "https://api.spotify.com/v1/artists/2OFij1ppCwYFCOTq7vzafi",
+          "id": "2OFij1ppCwYFCOTq7vzafi",
+          "name": "bees & honey",
+          "type": "artist",
+          "uri": "spotify:artist:2OFij1ppCwYFCOTq7vzafi"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/4gyYKUIAOEcP50RM1Sjzj6"
+      },
+      "href": "https://api.spotify.com/v1/albums/4gyYKUIAOEcP50RM1Sjzj6",
+      "id": "4gyYKUIAOEcP50RM1Sjzj6",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b273f67307349b14986af73d4fa0"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e02f67307349b14986af73d4fa0"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d00004851f67307349b14986af73d4fa0"
+        }
+      ],
+      "is_playable": true,
+      "name": "Show Me Love",
+      "release_date": "2025-02-07",
+      "release_date_precision": "day",
+      "total_tracks": 1,
+      "type": "album",
+      "uri": "spotify:album:4gyYKUIAOEcP50RM1Sjzj6"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/3ebS2RuCq8QeLyndUDmgB5"
+        },
+        "href": "https://api.spotify.com/v1/artists/3ebS2RuCq8QeLyndUDmgB5",
+        "id": "3ebS2RuCq8QeLyndUDmgB5",
+        "name": "WizTheMc",
+        "type": "artist",
+        "uri": "spotify:artist:3ebS2RuCq8QeLyndUDmgB5"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/2OFij1ppCwYFCOTq7vzafi"
+        },
+        "href": "https://api.spotify.com/v1/artists/2OFij1ppCwYFCOTq7vzafi",
+        "id": "2OFij1ppCwYFCOTq7vzafi",
+        "name": "bees & honey",
+        "type": "artist",
+        "uri": "spotify:artist:2OFij1ppCwYFCOTq7vzafi"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 176965,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "DE1FB2500005"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/5ITV0zqzjOYfFWpW0xBmRa"
+    },
+    "href": "https://api.spotify.com/v1/tracks/5ITV0zqzjOYfFWpW0xBmRa",
+    "id": "5ITV0zqzjOYfFWpW0xBmRa",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Show Me Love",
+    "track_number": 1,
+    "type": "track",
+    "uri": "spotify:track:5ITV0zqzjOYfFWpW0xBmRa",
+    "artist_country": "Nigeria"
+  }
+]

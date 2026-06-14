@@ -1,0 +1,782 @@
+[
+  {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
+          },
+          "href": "https://api.spotify.com/v1/artists/4q3ewBCX7sLwd24euuV69X",
+          "id": "4q3ewBCX7sLwd24euuV69X",
+          "name": "Bad Bunny",
+          "type": "artist",
+          "uri": "spotify:artist:4q3ewBCX7sLwd24euuV69X"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/5K79FLRUCSysQnVESLcTdb"
+      },
+      "href": "https://api.spotify.com/v1/albums/5K79FLRUCSysQnVESLcTdb",
+      "id": "5K79FLRUCSysQnVESLcTdb",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b273bbd45c8d36e0e045ef640411"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e02bbd45c8d36e0e045ef640411"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d00004851bbd45c8d36e0e045ef640411"
+        }
+      ],
+      "is_playable": true,
+      "name": "DeBÍ TiRAR MáS FOToS",
+      "release_date": "2025-01-05",
+      "release_date_precision": "day",
+      "total_tracks": 17,
+      "type": "album",
+      "uri": "spotify:album:5K79FLRUCSysQnVESLcTdb"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
+        },
+        "href": "https://api.spotify.com/v1/artists/4q3ewBCX7sLwd24euuV69X",
+        "id": "4q3ewBCX7sLwd24euuV69X",
+        "name": "Bad Bunny",
+        "type": "artist",
+        "uri": "spotify:artist:4q3ewBCX7sLwd24euuV69X"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 183685,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "QMFMF2447055"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/5TFD2bmFKGhoCRbX61nXY5"
+    },
+    "href": "https://api.spotify.com/v1/tracks/5TFD2bmFKGhoCRbX61nXY5",
+    "id": "5TFD2bmFKGhoCRbX61nXY5",
+    "is_local": false,
+    "is_playable": true,
+    "name": "NUEVAYoL",
+    "track_number": 1,
+    "type": "track",
+    "uri": "spotify:track:5TFD2bmFKGhoCRbX61nXY5",
+    "artist_country": "Puerto Rico"
+  },
+  {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
+          },
+          "href": "https://api.spotify.com/v1/artists/4q3ewBCX7sLwd24euuV69X",
+          "id": "4q3ewBCX7sLwd24euuV69X",
+          "name": "Bad Bunny",
+          "type": "artist",
+          "uri": "spotify:artist:4q3ewBCX7sLwd24euuV69X"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/3RQQmkQEvNCY4prGKE6oc5"
+      },
+      "href": "https://api.spotify.com/v1/albums/3RQQmkQEvNCY4prGKE6oc5",
+      "id": "3RQQmkQEvNCY4prGKE6oc5",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b27349d694203245f241a1bcaa72"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e0249d694203245f241a1bcaa72"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d0000485149d694203245f241a1bcaa72"
+        }
+      ],
+      "is_playable": true,
+      "name": "Un Verano Sin Ti",
+      "release_date": "2022-05-06",
+      "release_date_precision": "day",
+      "total_tracks": 23,
+      "type": "album",
+      "uri": "spotify:album:3RQQmkQEvNCY4prGKE6oc5"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
+        },
+        "href": "https://api.spotify.com/v1/artists/4q3ewBCX7sLwd24euuV69X",
+        "id": "4q3ewBCX7sLwd24euuV69X",
+        "name": "Bad Bunny",
+        "type": "artist",
+        "uri": "spotify:artist:4q3ewBCX7sLwd24euuV69X"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 243716,
+    "explicit": true,
+    "external_ids": {
+      "isrc": "QM6MZ2214878"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/1IHWl5LamUGEuP4ozKQSXZ"
+    },
+    "href": "https://api.spotify.com/v1/tracks/1IHWl5LamUGEuP4ozKQSXZ",
+    "id": "1IHWl5LamUGEuP4ozKQSXZ",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Tití Me Preguntó",
+    "track_number": 4,
+    "type": "track",
+    "uri": "spotify:track:1IHWl5LamUGEuP4ozKQSXZ",
+    "artist_country": "Puerto Rico"
+  },
+  {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
+          },
+          "href": "https://api.spotify.com/v1/artists/4q3ewBCX7sLwd24euuV69X",
+          "id": "4q3ewBCX7sLwd24euuV69X",
+          "name": "Bad Bunny",
+          "type": "artist",
+          "uri": "spotify:artist:4q3ewBCX7sLwd24euuV69X"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/5K79FLRUCSysQnVESLcTdb"
+      },
+      "href": "https://api.spotify.com/v1/albums/5K79FLRUCSysQnVESLcTdb",
+      "id": "5K79FLRUCSysQnVESLcTdb",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b273bbd45c8d36e0e045ef640411"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e02bbd45c8d36e0e045ef640411"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d00004851bbd45c8d36e0e045ef640411"
+        }
+      ],
+      "is_playable": true,
+      "name": "DeBÍ TiRAR MáS FOToS",
+      "release_date": "2025-01-05",
+      "release_date_precision": "day",
+      "total_tracks": 17,
+      "type": "album",
+      "uri": "spotify:album:5K79FLRUCSysQnVESLcTdb"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
+        },
+        "href": "https://api.spotify.com/v1/artists/4q3ewBCX7sLwd24euuV69X",
+        "id": "4q3ewBCX7sLwd24euuV69X",
+        "name": "Bad Bunny",
+        "type": "artist",
+        "uri": "spotify:artist:4q3ewBCX7sLwd24euuV69X"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 237117,
+    "explicit": true,
+    "external_ids": {
+      "isrc": "QMFMF2447070"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/3sK8wGT43QFpWrvNQsrQya"
+    },
+    "href": "https://api.spotify.com/v1/tracks/3sK8wGT43QFpWrvNQsrQya",
+    "id": "3sK8wGT43QFpWrvNQsrQya",
+    "is_local": false,
+    "is_playable": true,
+    "name": "DtMF",
+    "track_number": 16,
+    "type": "track",
+    "uri": "spotify:track:3sK8wGT43QFpWrvNQsrQya",
+    "artist_country": "Puerto Rico"
+  },
+  {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
+          },
+          "href": "https://api.spotify.com/v1/artists/4q3ewBCX7sLwd24euuV69X",
+          "id": "4q3ewBCX7sLwd24euuV69X",
+          "name": "Bad Bunny",
+          "type": "artist",
+          "uri": "spotify:artist:4q3ewBCX7sLwd24euuV69X"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/5K79FLRUCSysQnVESLcTdb"
+      },
+      "href": "https://api.spotify.com/v1/albums/5K79FLRUCSysQnVESLcTdb",
+      "id": "5K79FLRUCSysQnVESLcTdb",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b273bbd45c8d36e0e045ef640411"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e02bbd45c8d36e0e045ef640411"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d00004851bbd45c8d36e0e045ef640411"
+        }
+      ],
+      "is_playable": true,
+      "name": "DeBÍ TiRAR MáS FOToS",
+      "release_date": "2025-01-05",
+      "release_date_precision": "day",
+      "total_tracks": 17,
+      "type": "album",
+      "uri": "spotify:album:5K79FLRUCSysQnVESLcTdb"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
+        },
+        "href": "https://api.spotify.com/v1/artists/4q3ewBCX7sLwd24euuV69X",
+        "id": "4q3ewBCX7sLwd24euuV69X",
+        "name": "Bad Bunny",
+        "type": "artist",
+        "uri": "spotify:artist:4q3ewBCX7sLwd24euuV69X"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 367725,
+    "explicit": true,
+    "external_ids": {
+      "isrc": "QMFMF2447057"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/2lTm559tuIvatlT1u0JYG2"
+    },
+    "href": "https://api.spotify.com/v1/tracks/2lTm559tuIvatlT1u0JYG2",
+    "id": "2lTm559tuIvatlT1u0JYG2",
+    "is_local": false,
+    "is_playable": true,
+    "name": "BAILE INoLVIDABLE",
+    "track_number": 3,
+    "type": "track",
+    "uri": "spotify:track:2lTm559tuIvatlT1u0JYG2",
+    "artist_country": "Puerto Rico"
+  },
+  {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
+          },
+          "href": "https://api.spotify.com/v1/artists/4q3ewBCX7sLwd24euuV69X",
+          "id": "4q3ewBCX7sLwd24euuV69X",
+          "name": "Bad Bunny",
+          "type": "artist",
+          "uri": "spotify:artist:4q3ewBCX7sLwd24euuV69X"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/5K79FLRUCSysQnVESLcTdb"
+      },
+      "href": "https://api.spotify.com/v1/albums/5K79FLRUCSysQnVESLcTdb",
+      "id": "5K79FLRUCSysQnVESLcTdb",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b273bbd45c8d36e0e045ef640411"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e02bbd45c8d36e0e045ef640411"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d00004851bbd45c8d36e0e045ef640411"
+        }
+      ],
+      "is_playable": true,
+      "name": "DeBÍ TiRAR MáS FOToS",
+      "release_date": "2025-01-05",
+      "release_date_precision": "day",
+      "total_tracks": 17,
+      "type": "album",
+      "uri": "spotify:album:5K79FLRUCSysQnVESLcTdb"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
+        },
+        "href": "https://api.spotify.com/v1/artists/4q3ewBCX7sLwd24euuV69X",
+        "id": "4q3ewBCX7sLwd24euuV69X",
+        "name": "Bad Bunny",
+        "type": "artist",
+        "uri": "spotify:artist:4q3ewBCX7sLwd24euuV69X"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/1uZVxckdGGKhFMpCnupXmP"
+        },
+        "href": "https://api.spotify.com/v1/artists/1uZVxckdGGKhFMpCnupXmP",
+        "id": "1uZVxckdGGKhFMpCnupXmP",
+        "name": "Los Pleneros de la Cresta",
+        "type": "artist",
+        "uri": "spotify:artist:1uZVxckdGGKhFMpCnupXmP"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 228836,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "QMFMF2447066"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/6VNXmo59yDYgcwLS17UNAW"
+    },
+    "href": "https://api.spotify.com/v1/tracks/6VNXmo59yDYgcwLS17UNAW",
+    "id": "6VNXmo59yDYgcwLS17UNAW",
+    "is_local": false,
+    "is_playable": true,
+    "name": "CAFé CON RON",
+    "track_number": 12,
+    "type": "track",
+    "uri": "spotify:track:6VNXmo59yDYgcwLS17UNAW",
+    "artist_country": "Puerto Rico"
+  },
+  {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
+          },
+          "href": "https://api.spotify.com/v1/artists/4q3ewBCX7sLwd24euuV69X",
+          "id": "4q3ewBCX7sLwd24euuV69X",
+          "name": "Bad Bunny",
+          "type": "artist",
+          "uri": "spotify:artist:4q3ewBCX7sLwd24euuV69X"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/5K79FLRUCSysQnVESLcTdb"
+      },
+      "href": "https://api.spotify.com/v1/albums/5K79FLRUCSysQnVESLcTdb",
+      "id": "5K79FLRUCSysQnVESLcTdb",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b273bbd45c8d36e0e045ef640411"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e02bbd45c8d36e0e045ef640411"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d00004851bbd45c8d36e0e045ef640411"
+        }
+      ],
+      "is_playable": true,
+      "name": "DeBÍ TiRAR MáS FOToS",
+      "release_date": "2025-01-05",
+      "release_date_precision": "day",
+      "total_tracks": 17,
+      "type": "album",
+      "uri": "spotify:album:5K79FLRUCSysQnVESLcTdb"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
+        },
+        "href": "https://api.spotify.com/v1/artists/4q3ewBCX7sLwd24euuV69X",
+        "id": "4q3ewBCX7sLwd24euuV69X",
+        "name": "Bad Bunny",
+        "type": "artist",
+        "uri": "spotify:artist:4q3ewBCX7sLwd24euuV69X"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 213010,
+    "explicit": true,
+    "external_ids": {
+      "isrc": "QMFMF2447071"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/3G7agPwWfcORnWCAGMDOpm"
+    },
+    "href": "https://api.spotify.com/v1/tracks/3G7agPwWfcORnWCAGMDOpm",
+    "id": "3G7agPwWfcORnWCAGMDOpm",
+    "is_local": false,
+    "is_playable": true,
+    "name": "LA MuDANZA",
+    "track_number": 17,
+    "type": "track",
+    "uri": "spotify:track:3G7agPwWfcORnWCAGMDOpm",
+    "artist_country": "Puerto Rico"
+  },
+  {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
+          },
+          "href": "https://api.spotify.com/v1/artists/4q3ewBCX7sLwd24euuV69X",
+          "id": "4q3ewBCX7sLwd24euuV69X",
+          "name": "Bad Bunny",
+          "type": "artist",
+          "uri": "spotify:artist:4q3ewBCX7sLwd24euuV69X"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/4FftCsAcXXD1nFO9RFUNFO"
+      },
+      "href": "https://api.spotify.com/v1/albums/4FftCsAcXXD1nFO9RFUNFO",
+      "id": "4FftCsAcXXD1nFO9RFUNFO",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b2732ea1f035463d11e1fc3b193d"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e022ea1f035463d11e1fc3b193d"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d000048512ea1f035463d11e1fc3b193d"
+        }
+      ],
+      "is_playable": true,
+      "name": "nadie sabe lo que va a pasar mañana",
+      "release_date": "2023-10-13",
+      "release_date_precision": "day",
+      "total_tracks": 22,
+      "type": "album",
+      "uri": "spotify:album:4FftCsAcXXD1nFO9RFUNFO"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
+        },
+        "href": "https://api.spotify.com/v1/artists/4q3ewBCX7sLwd24euuV69X",
+        "id": "4q3ewBCX7sLwd24euuV69X",
+        "name": "Bad Bunny",
+        "type": "artist",
+        "uri": "spotify:artist:4q3ewBCX7sLwd24euuV69X"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 267194,
+    "explicit": true,
+    "external_ids": {
+      "isrc": "QMFME2364182"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/4MjDJD8cW7iVeWInc2Bdyj"
+    },
+    "href": "https://api.spotify.com/v1/tracks/4MjDJD8cW7iVeWInc2Bdyj",
+    "id": "4MjDJD8cW7iVeWInc2Bdyj",
+    "is_local": false,
+    "is_playable": true,
+    "name": "MONACO",
+    "track_number": 2,
+    "type": "track",
+    "uri": "spotify:track:4MjDJD8cW7iVeWInc2Bdyj",
+    "artist_country": "Puerto Rico"
+  },
+  {
+    "album": {
+      "album_type": "single",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
+          },
+          "href": "https://api.spotify.com/v1/artists/4q3ewBCX7sLwd24euuV69X",
+          "id": "4q3ewBCX7sLwd24euuV69X",
+          "name": "Bad Bunny",
+          "type": "artist",
+          "uri": "spotify:artist:4q3ewBCX7sLwd24euuV69X"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/28vAC4dZDuZTEZ2gfM1mWq"
+      },
+      "href": "https://api.spotify.com/v1/albums/28vAC4dZDuZTEZ2gfM1mWq",
+      "id": "28vAC4dZDuZTEZ2gfM1mWq",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b2733cbc04e62b84889fab419d89"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e023cbc04e62b84889fab419d89"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d000048513cbc04e62b84889fab419d89"
+        }
+      ],
+      "is_playable": true,
+      "name": "Super Bowl LX Halftime Show (Live)",
+      "release_date": "2026-02-08",
+      "release_date_precision": "day",
+      "total_tracks": 1,
+      "type": "album",
+      "uri": "spotify:album:28vAC4dZDuZTEZ2gfM1mWq"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
+        },
+        "href": "https://api.spotify.com/v1/artists/4q3ewBCX7sLwd24euuV69X",
+        "id": "4q3ewBCX7sLwd24euuV69X",
+        "name": "Bad Bunny",
+        "type": "artist",
+        "uri": "spotify:artist:4q3ewBCX7sLwd24euuV69X"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/1oj9F8x44ah5gxYecEj8ch"
+        },
+        "href": "https://api.spotify.com/v1/artists/1oj9F8x44ah5gxYecEj8ch",
+        "id": "1oj9F8x44ah5gxYecEj8ch",
+        "name": "NFL",
+        "type": "artist",
+        "uri": "spotify:artist:1oj9F8x44ah5gxYecEj8ch"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 821036,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "NL8RL2610976"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/4xHUmLvjopsg2byxAEZRnC"
+    },
+    "href": "https://api.spotify.com/v1/tracks/4xHUmLvjopsg2byxAEZRnC",
+    "id": "4xHUmLvjopsg2byxAEZRnC",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Super Bowl LX Halftime Show - Live",
+    "track_number": 1,
+    "type": "track",
+    "uri": "spotify:track:4xHUmLvjopsg2byxAEZRnC",
+    "artist_country": "Puerto Rico"
+  },
+  {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/1IAEef07H0fd9aA8aUHUlL"
+          },
+          "href": "https://api.spotify.com/v1/artists/1IAEef07H0fd9aA8aUHUlL",
+          "id": "1IAEef07H0fd9aA8aUHUlL",
+          "name": "Omer Adam",
+          "type": "artist",
+          "uri": "spotify:artist:1IAEef07H0fd9aA8aUHUlL"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/0jcuylGpmKfQxQFirBkN6F"
+      },
+      "href": "https://api.spotify.com/v1/albums/0jcuylGpmKfQxQFirBkN6F",
+      "id": "0jcuylGpmKfQxQFirBkN6F",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b2732b17e1a552e595e62027c79b"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e022b17e1a552e595e62027c79b"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d000048512b17e1a552e595e62027c79b"
+        }
+      ],
+      "is_playable": true,
+      "name": "חלק מהנצח",
+      "release_date": "2026-02-19",
+      "release_date_precision": "day",
+      "total_tracks": 17,
+      "type": "album",
+      "uri": "spotify:album:0jcuylGpmKfQxQFirBkN6F"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/1IAEef07H0fd9aA8aUHUlL"
+        },
+        "href": "https://api.spotify.com/v1/artists/1IAEef07H0fd9aA8aUHUlL",
+        "id": "1IAEef07H0fd9aA8aUHUlL",
+        "name": "Omer Adam",
+        "type": "artist",
+        "uri": "spotify:artist:1IAEef07H0fd9aA8aUHUlL"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 210138,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "IL1012600632"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/3CdPL5qF03DtSPZMhECaqu"
+    },
+    "href": "https://api.spotify.com/v1/tracks/3CdPL5qF03DtSPZMhECaqu",
+    "id": "3CdPL5qF03DtSPZMhECaqu",
+    "is_local": false,
+    "is_playable": true,
+    "name": "בן 32",
+    "track_number": 11,
+    "type": "track",
+    "uri": "spotify:track:3CdPL5qF03DtSPZMhECaqu",
+    "artist_country": "Puerto Rico"
+  },
+  {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/1IAEef07H0fd9aA8aUHUlL"
+          },
+          "href": "https://api.spotify.com/v1/artists/1IAEef07H0fd9aA8aUHUlL",
+          "id": "1IAEef07H0fd9aA8aUHUlL",
+          "name": "Omer Adam",
+          "type": "artist",
+          "uri": "spotify:artist:1IAEef07H0fd9aA8aUHUlL"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/0jcuylGpmKfQxQFirBkN6F"
+      },
+      "href": "https://api.spotify.com/v1/albums/0jcuylGpmKfQxQFirBkN6F",
+      "id": "0jcuylGpmKfQxQFirBkN6F",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b2732b17e1a552e595e62027c79b"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e022b17e1a552e595e62027c79b"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d000048512b17e1a552e595e62027c79b"
+        }
+      ],
+      "is_playable": true,
+      "name": "חלק מהנצח",
+      "release_date": "2026-02-19",
+      "release_date_precision": "day",
+      "total_tracks": 17,
+      "type": "album",
+      "uri": "spotify:album:0jcuylGpmKfQxQFirBkN6F"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/1IAEef07H0fd9aA8aUHUlL"
+        },
+        "href": "https://api.spotify.com/v1/artists/1IAEef07H0fd9aA8aUHUlL",
+        "id": "1IAEef07H0fd9aA8aUHUlL",
+        "name": "Omer Adam",
+        "type": "artist",
+        "uri": "spotify:artist:1IAEef07H0fd9aA8aUHUlL"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 181415,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "IL1012600622"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/64bfvxCPzxyljgC4aPi4vu"
+    },
+    "href": "https://api.spotify.com/v1/tracks/64bfvxCPzxyljgC4aPi4vu",
+    "id": "64bfvxCPzxyljgC4aPi4vu",
+    "is_local": false,
+    "is_playable": true,
+    "name": "משפחה וכבוד",
+    "track_number": 1,
+    "type": "track",
+    "uri": "spotify:track:64bfvxCPzxyljgC4aPi4vu",
+    "artist_country": "Puerto Rico"
+  }
+]

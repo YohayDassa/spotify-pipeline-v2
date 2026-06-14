@@ -1,0 +1,492 @@
+[
+  {
+    "album": {
+      "album_type": "single",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/3zaDigUwjHvjOkSn0NDf9x"
+          },
+          "href": "https://api.spotify.com/v1/artists/3zaDigUwjHvjOkSn0NDf9x",
+          "id": "3zaDigUwjHvjOkSn0NDf9x",
+          "name": "BNXN",
+          "type": "artist",
+          "uri": "spotify:artist:3zaDigUwjHvjOkSn0NDf9x"
+        },
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/408vMm7y1227ASq7GmWygZ"
+          },
+          "href": "https://api.spotify.com/v1/artists/408vMm7y1227ASq7GmWygZ",
+          "id": "408vMm7y1227ASq7GmWygZ",
+          "name": "Sarz",
+          "type": "artist",
+          "uri": "spotify:artist:408vMm7y1227ASq7GmWygZ"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/267RcozdqaQbY90DqurUBZ"
+      },
+      "href": "https://api.spotify.com/v1/albums/267RcozdqaQbY90DqurUBZ",
+      "id": "267RcozdqaQbY90DqurUBZ",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b2734a088f73affacb2ff9e2ca18"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e024a088f73affacb2ff9e2ca18"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d000048514a088f73affacb2ff9e2ca18"
+        }
+      ],
+      "is_playable": true,
+      "name": "Back Outside",
+      "release_date": "2026-04-20",
+      "release_date_precision": "day",
+      "total_tracks": 1,
+      "type": "album",
+      "uri": "spotify:album:267RcozdqaQbY90DqurUBZ"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/3zaDigUwjHvjOkSn0NDf9x"
+        },
+        "href": "https://api.spotify.com/v1/artists/3zaDigUwjHvjOkSn0NDf9x",
+        "id": "3zaDigUwjHvjOkSn0NDf9x",
+        "name": "BNXN",
+        "type": "artist",
+        "uri": "spotify:artist:3zaDigUwjHvjOkSn0NDf9x"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/408vMm7y1227ASq7GmWygZ"
+        },
+        "href": "https://api.spotify.com/v1/artists/408vMm7y1227ASq7GmWygZ",
+        "id": "408vMm7y1227ASq7GmWygZ",
+        "name": "Sarz",
+        "type": "artist",
+        "uri": "spotify:artist:408vMm7y1227ASq7GmWygZ"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 211090,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "USUYG1803210"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/5WTj1jVzufTuSzFMyjy60M"
+    },
+    "href": "https://api.spotify.com/v1/tracks/5WTj1jVzufTuSzFMyjy60M",
+    "id": "5WTj1jVzufTuSzFMyjy60M",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Back Outside",
+    "track_number": 1,
+    "type": "track",
+    "uri": "spotify:track:5WTj1jVzufTuSzFMyjy60M",
+    "artist_country": "Nigeria"
+  },
+  {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/3tVQdUvClmAT7URs9V3rsp"
+          },
+          "href": "https://api.spotify.com/v1/artists/3tVQdUvClmAT7URs9V3rsp",
+          "id": "3tVQdUvClmAT7URs9V3rsp",
+          "name": "Wizkid",
+          "type": "artist",
+          "uri": "spotify:artist:3tVQdUvClmAT7URs9V3rsp"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/6bCs4XCCkm9cTwlswlu0VD"
+      },
+      "href": "https://api.spotify.com/v1/albums/6bCs4XCCkm9cTwlswlu0VD",
+      "id": "6bCs4XCCkm9cTwlswlu0VD",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b2735e4d1c49ee120249d48597e6"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e025e4d1c49ee120249d48597e6"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d000048515e4d1c49ee120249d48597e6"
+        }
+      ],
+      "is_playable": true,
+      "name": "Made In Lagos: Deluxe Edition",
+      "release_date": "2021-08-27",
+      "release_date_precision": "day",
+      "total_tracks": 18,
+      "type": "album",
+      "uri": "spotify:album:6bCs4XCCkm9cTwlswlu0VD"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/3tVQdUvClmAT7URs9V3rsp"
+        },
+        "href": "https://api.spotify.com/v1/artists/3tVQdUvClmAT7URs9V3rsp",
+        "id": "3tVQdUvClmAT7URs9V3rsp",
+        "name": "Wizkid",
+        "type": "artist",
+        "uri": "spotify:artist:3tVQdUvClmAT7URs9V3rsp"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/3zaDigUwjHvjOkSn0NDf9x"
+        },
+        "href": "https://api.spotify.com/v1/artists/3zaDigUwjHvjOkSn0NDf9x",
+        "id": "3zaDigUwjHvjOkSn0NDf9x",
+        "name": "BNXN",
+        "type": "artist",
+        "uri": "spotify:artist:3zaDigUwjHvjOkSn0NDf9x"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 209735,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "USRC12102465"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/6jdTkoEaer7XNGSblczoSu"
+    },
+    "href": "https://api.spotify.com/v1/tracks/6jdTkoEaer7XNGSblczoSu",
+    "id": "6jdTkoEaer7XNGSblczoSu",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Mood (feat. BNXN)",
+    "track_number": 16,
+    "type": "track",
+    "uri": "spotify:track:6jdTkoEaer7XNGSblczoSu",
+    "artist_country": "Nigeria"
+  },
+  {
+    "album": {
+      "album_type": "single",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/3NbqBIc16CNAe5nYSmHR3p"
+          },
+          "href": "https://api.spotify.com/v1/artists/3NbqBIc16CNAe5nYSmHR3p",
+          "id": "3NbqBIc16CNAe5nYSmHR3p",
+          "name": "JAE5",
+          "type": "artist",
+          "uri": "spotify:artist:3NbqBIc16CNAe5nYSmHR3p"
+        },
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/6Ip8FS7vWT1uKkJSweANQK"
+          },
+          "href": "https://api.spotify.com/v1/artists/6Ip8FS7vWT1uKkJSweANQK",
+          "id": "6Ip8FS7vWT1uKkJSweANQK",
+          "name": "Dave",
+          "type": "artist",
+          "uri": "spotify:artist:6Ip8FS7vWT1uKkJSweANQK"
+        },
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/3zaDigUwjHvjOkSn0NDf9x"
+          },
+          "href": "https://api.spotify.com/v1/artists/3zaDigUwjHvjOkSn0NDf9x",
+          "id": "3zaDigUwjHvjOkSn0NDf9x",
+          "name": "BNXN",
+          "type": "artist",
+          "uri": "spotify:artist:3zaDigUwjHvjOkSn0NDf9x"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/1HpHd9hLNy77kZx5w07xqD"
+      },
+      "href": "https://api.spotify.com/v1/albums/1HpHd9hLNy77kZx5w07xqD",
+      "id": "1HpHd9hLNy77kZx5w07xqD",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b27309647192aa4cb0fff661dddf"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e0209647192aa4cb0fff661dddf"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d0000485109647192aa4cb0fff661dddf"
+        }
+      ],
+      "is_playable": true,
+      "name": "Propeller (feat. Dave & BNXN)",
+      "release_date": "2022-07-28",
+      "release_date_precision": "day",
+      "total_tracks": 1,
+      "type": "album",
+      "uri": "spotify:album:1HpHd9hLNy77kZx5w07xqD"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/3NbqBIc16CNAe5nYSmHR3p"
+        },
+        "href": "https://api.spotify.com/v1/artists/3NbqBIc16CNAe5nYSmHR3p",
+        "id": "3NbqBIc16CNAe5nYSmHR3p",
+        "name": "JAE5",
+        "type": "artist",
+        "uri": "spotify:artist:3NbqBIc16CNAe5nYSmHR3p"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/6Ip8FS7vWT1uKkJSweANQK"
+        },
+        "href": "https://api.spotify.com/v1/artists/6Ip8FS7vWT1uKkJSweANQK",
+        "id": "6Ip8FS7vWT1uKkJSweANQK",
+        "name": "Dave",
+        "type": "artist",
+        "uri": "spotify:artist:6Ip8FS7vWT1uKkJSweANQK"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/3zaDigUwjHvjOkSn0NDf9x"
+        },
+        "href": "https://api.spotify.com/v1/artists/3zaDigUwjHvjOkSn0NDf9x",
+        "id": "3zaDigUwjHvjOkSn0NDf9x",
+        "name": "BNXN",
+        "type": "artist",
+        "uri": "spotify:artist:3zaDigUwjHvjOkSn0NDf9x"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 204440,
+    "explicit": true,
+    "external_ids": {
+      "isrc": "GBARL2200306"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/4A7sSA10D35HQUNrSOl5Zo"
+    },
+    "href": "https://api.spotify.com/v1/tracks/4A7sSA10D35HQUNrSOl5Zo",
+    "id": "4A7sSA10D35HQUNrSOl5Zo",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Propeller (feat. Dave & BNXN)",
+    "track_number": 1,
+    "type": "track",
+    "uri": "spotify:track:4A7sSA10D35HQUNrSOl5Zo",
+    "artist_country": "Nigeria"
+  },
+  {
+    "album": {
+      "album_type": "single",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/5Jv1MsZBh0sqokFq7pU8Xg"
+          },
+          "href": "https://api.spotify.com/v1/artists/5Jv1MsZBh0sqokFq7pU8Xg",
+          "id": "5Jv1MsZBh0sqokFq7pU8Xg",
+          "name": "Pheelz",
+          "type": "artist",
+          "uri": "spotify:artist:5Jv1MsZBh0sqokFq7pU8Xg"
+        },
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/3zaDigUwjHvjOkSn0NDf9x"
+          },
+          "href": "https://api.spotify.com/v1/artists/3zaDigUwjHvjOkSn0NDf9x",
+          "id": "3zaDigUwjHvjOkSn0NDf9x",
+          "name": "BNXN",
+          "type": "artist",
+          "uri": "spotify:artist:3zaDigUwjHvjOkSn0NDf9x"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/4QEC4uzBJJfLVv2bD337g1"
+      },
+      "href": "https://api.spotify.com/v1/albums/4QEC4uzBJJfLVv2bD337g1",
+      "id": "4QEC4uzBJJfLVv2bD337g1",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b27347fb5646baaff836507c4775"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e0247fb5646baaff836507c4775"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d0000485147fb5646baaff836507c4775"
+        }
+      ],
+      "is_playable": true,
+      "name": "Finesse",
+      "release_date": "2022-03-03",
+      "release_date_precision": "day",
+      "total_tracks": 1,
+      "type": "album",
+      "uri": "spotify:album:4QEC4uzBJJfLVv2bD337g1"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/5Jv1MsZBh0sqokFq7pU8Xg"
+        },
+        "href": "https://api.spotify.com/v1/artists/5Jv1MsZBh0sqokFq7pU8Xg",
+        "id": "5Jv1MsZBh0sqokFq7pU8Xg",
+        "name": "Pheelz",
+        "type": "artist",
+        "uri": "spotify:artist:5Jv1MsZBh0sqokFq7pU8Xg"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/3zaDigUwjHvjOkSn0NDf9x"
+        },
+        "href": "https://api.spotify.com/v1/artists/3zaDigUwjHvjOkSn0NDf9x",
+        "id": "3zaDigUwjHvjOkSn0NDf9x",
+        "name": "BNXN",
+        "type": "artist",
+        "uri": "spotify:artist:3zaDigUwjHvjOkSn0NDf9x"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 155293,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "QZQAY2239272"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/4Gasn91fsCefnN8zM5GjA8"
+    },
+    "href": "https://api.spotify.com/v1/tracks/4Gasn91fsCefnN8zM5GjA8",
+    "id": "4Gasn91fsCefnN8zM5GjA8",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Finesse",
+    "track_number": 1,
+    "type": "track",
+    "uri": "spotify:track:4Gasn91fsCefnN8zM5GjA8",
+    "artist_country": "Nigeria"
+  },
+  {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/0a1SidMjD8D6EHvJph4n2H"
+          },
+          "href": "https://api.spotify.com/v1/artists/0a1SidMjD8D6EHvJph4n2H",
+          "id": "0a1SidMjD8D6EHvJph4n2H",
+          "name": "Ruger",
+          "type": "artist",
+          "uri": "spotify:artist:0a1SidMjD8D6EHvJph4n2H"
+        },
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/3zaDigUwjHvjOkSn0NDf9x"
+          },
+          "href": "https://api.spotify.com/v1/artists/3zaDigUwjHvjOkSn0NDf9x",
+          "id": "3zaDigUwjHvjOkSn0NDf9x",
+          "name": "BNXN",
+          "type": "artist",
+          "uri": "spotify:artist:3zaDigUwjHvjOkSn0NDf9x"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/1L9bJDoHYbV5NbUmIT36gu"
+      },
+      "href": "https://api.spotify.com/v1/albums/1L9bJDoHYbV5NbUmIT36gu",
+      "id": "1L9bJDoHYbV5NbUmIT36gu",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b2739608d3593935e4733a86ef06"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e029608d3593935e4733a86ef06"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d000048519608d3593935e4733a86ef06"
+        }
+      ],
+      "is_playable": true,
+      "name": "RnB",
+      "release_date": "2024-04-17",
+      "release_date_precision": "day",
+      "total_tracks": 7,
+      "type": "album",
+      "uri": "spotify:album:1L9bJDoHYbV5NbUmIT36gu"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/0a1SidMjD8D6EHvJph4n2H"
+        },
+        "href": "https://api.spotify.com/v1/artists/0a1SidMjD8D6EHvJph4n2H",
+        "id": "0a1SidMjD8D6EHvJph4n2H",
+        "name": "Ruger",
+        "type": "artist",
+        "uri": "spotify:artist:0a1SidMjD8D6EHvJph4n2H"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/3zaDigUwjHvjOkSn0NDf9x"
+        },
+        "href": "https://api.spotify.com/v1/artists/3zaDigUwjHvjOkSn0NDf9x",
+        "id": "3zaDigUwjHvjOkSn0NDf9x",
+        "name": "BNXN",
+        "type": "artist",
+        "uri": "spotify:artist:3zaDigUwjHvjOkSn0NDf9x"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 154909,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "USUYG1540235"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/5s33nLb8BCeeKep2rfG7To"
+    },
+    "href": "https://api.spotify.com/v1/tracks/5s33nLb8BCeeKep2rfG7To",
+    "id": "5s33nLb8BCeeKep2rfG7To",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Bae Bae",
+    "track_number": 1,
+    "type": "track",
+    "uri": "spotify:track:5s33nLb8BCeeKep2rfG7To",
+    "artist_country": "Nigeria"
+  }
+]

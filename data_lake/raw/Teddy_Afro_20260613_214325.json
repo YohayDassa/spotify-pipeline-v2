@@ -1,0 +1,762 @@
+[
+  {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/08oMhAUN23C91R1zltrR6p"
+          },
+          "href": "https://api.spotify.com/v1/artists/08oMhAUN23C91R1zltrR6p",
+          "id": "08oMhAUN23C91R1zltrR6p",
+          "name": "Teddy Afro",
+          "type": "artist",
+          "uri": "spotify:artist:08oMhAUN23C91R1zltrR6p"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/45IZpaDLvRmwbe9w8ICtTW"
+      },
+      "href": "https://api.spotify.com/v1/albums/45IZpaDLvRmwbe9w8ICtTW",
+      "id": "45IZpaDLvRmwbe9w8ICtTW",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b27352fc2861b5740f4fe7b6b045"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e0252fc2861b5740f4fe7b6b045"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d0000485152fc2861b5740f4fe7b6b045"
+        }
+      ],
+      "is_playable": true,
+      "name": "Etorika",
+      "release_date": "2026-04-17",
+      "release_date_precision": "day",
+      "total_tracks": 18,
+      "type": "album",
+      "uri": "spotify:album:45IZpaDLvRmwbe9w8ICtTW"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/08oMhAUN23C91R1zltrR6p"
+        },
+        "href": "https://api.spotify.com/v1/artists/08oMhAUN23C91R1zltrR6p",
+        "id": "08oMhAUN23C91R1zltrR6p",
+        "name": "Teddy Afro",
+        "type": "artist",
+        "uri": "spotify:artist:08oMhAUN23C91R1zltrR6p"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 438305,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "QZWFH2631383"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/1UtV70tciiIMGk2b4l8TXv"
+    },
+    "href": "https://api.spotify.com/v1/tracks/1UtV70tciiIMGk2b4l8TXv",
+    "id": "1UtV70tciiIMGk2b4l8TXv",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Das Tal (Ansaw)",
+    "track_number": 1,
+    "type": "track",
+    "uri": "spotify:track:1UtV70tciiIMGk2b4l8TXv",
+    "artist_country": "Ethiopia"
+  },
+  {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/08oMhAUN23C91R1zltrR6p"
+          },
+          "href": "https://api.spotify.com/v1/artists/08oMhAUN23C91R1zltrR6p",
+          "id": "08oMhAUN23C91R1zltrR6p",
+          "name": "Teddy Afro",
+          "type": "artist",
+          "uri": "spotify:artist:08oMhAUN23C91R1zltrR6p"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/45IZpaDLvRmwbe9w8ICtTW"
+      },
+      "href": "https://api.spotify.com/v1/albums/45IZpaDLvRmwbe9w8ICtTW",
+      "id": "45IZpaDLvRmwbe9w8ICtTW",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b27352fc2861b5740f4fe7b6b045"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e0252fc2861b5740f4fe7b6b045"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d0000485152fc2861b5740f4fe7b6b045"
+        }
+      ],
+      "is_playable": true,
+      "name": "Etorika",
+      "release_date": "2026-04-17",
+      "release_date_precision": "day",
+      "total_tracks": 18,
+      "type": "album",
+      "uri": "spotify:album:45IZpaDLvRmwbe9w8ICtTW"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/08oMhAUN23C91R1zltrR6p"
+        },
+        "href": "https://api.spotify.com/v1/artists/08oMhAUN23C91R1zltrR6p",
+        "id": "08oMhAUN23C91R1zltrR6p",
+        "name": "Teddy Afro",
+        "type": "artist",
+        "uri": "spotify:artist:08oMhAUN23C91R1zltrR6p"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 393333,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "QZWFH2631400"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/1NB4UkzI7nwqjnEtKwoMey"
+    },
+    "href": "https://api.spotify.com/v1/tracks/1NB4UkzI7nwqjnEtKwoMey",
+    "id": "1NB4UkzI7nwqjnEtKwoMey",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Jember",
+    "track_number": 18,
+    "type": "track",
+    "uri": "spotify:track:1NB4UkzI7nwqjnEtKwoMey",
+    "artist_country": "Ethiopia"
+  },
+  {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/08oMhAUN23C91R1zltrR6p"
+          },
+          "href": "https://api.spotify.com/v1/artists/08oMhAUN23C91R1zltrR6p",
+          "id": "08oMhAUN23C91R1zltrR6p",
+          "name": "Teddy Afro",
+          "type": "artist",
+          "uri": "spotify:artist:08oMhAUN23C91R1zltrR6p"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/4EVEPI1V6dWOEw2wN1ghmJ"
+      },
+      "href": "https://api.spotify.com/v1/albums/4EVEPI1V6dWOEw2wN1ghmJ",
+      "id": "4EVEPI1V6dWOEw2wN1ghmJ",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b273dd35f03d80be45bb22d96b7e"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e02dd35f03d80be45bb22d96b7e"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d00004851dd35f03d80be45bb22d96b7e"
+        }
+      ],
+      "is_playable": true,
+      "name": "Ethiopia",
+      "release_date": "2017-05-02",
+      "release_date_precision": "day",
+      "total_tracks": 14,
+      "type": "album",
+      "uri": "spotify:album:4EVEPI1V6dWOEw2wN1ghmJ"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/08oMhAUN23C91R1zltrR6p"
+        },
+        "href": "https://api.spotify.com/v1/artists/08oMhAUN23C91R1zltrR6p",
+        "id": "08oMhAUN23C91R1zltrR6p",
+        "name": "Teddy Afro",
+        "type": "artist",
+        "uri": "spotify:artist:08oMhAUN23C91R1zltrR6p"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 397093,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "usdy41720376"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/6QGdSpLFgV2XSFETaDXf0Z"
+    },
+    "href": "https://api.spotify.com/v1/tracks/6QGdSpLFgV2XSFETaDXf0Z",
+    "id": "6QGdSpLFgV2XSFETaDXf0Z",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Ethiopia",
+    "track_number": 1,
+    "type": "track",
+    "uri": "spotify:track:6QGdSpLFgV2XSFETaDXf0Z",
+    "artist_country": "Ethiopia"
+  },
+  {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/08oMhAUN23C91R1zltrR6p"
+          },
+          "href": "https://api.spotify.com/v1/artists/08oMhAUN23C91R1zltrR6p",
+          "id": "08oMhAUN23C91R1zltrR6p",
+          "name": "Teddy Afro",
+          "type": "artist",
+          "uri": "spotify:artist:08oMhAUN23C91R1zltrR6p"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/45IZpaDLvRmwbe9w8ICtTW"
+      },
+      "href": "https://api.spotify.com/v1/albums/45IZpaDLvRmwbe9w8ICtTW",
+      "id": "45IZpaDLvRmwbe9w8ICtTW",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b27352fc2861b5740f4fe7b6b045"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e0252fc2861b5740f4fe7b6b045"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d0000485152fc2861b5740f4fe7b6b045"
+        }
+      ],
+      "is_playable": true,
+      "name": "Etorika",
+      "release_date": "2026-04-17",
+      "release_date_precision": "day",
+      "total_tracks": 18,
+      "type": "album",
+      "uri": "spotify:album:45IZpaDLvRmwbe9w8ICtTW"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/08oMhAUN23C91R1zltrR6p"
+        },
+        "href": "https://api.spotify.com/v1/artists/08oMhAUN23C91R1zltrR6p",
+        "id": "08oMhAUN23C91R1zltrR6p",
+        "name": "Teddy Afro",
+        "type": "artist",
+        "uri": "spotify:artist:08oMhAUN23C91R1zltrR6p"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 302210,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "QZWFH2631391"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/24HI7QnQdANExXzERYFG5X"
+    },
+    "href": "https://api.spotify.com/v1/tracks/24HI7QnQdANExXzERYFG5X",
+    "id": "24HI7QnQdANExXzERYFG5X",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Shih Bibal (Back to 90s)",
+    "track_number": 9,
+    "type": "track",
+    "uri": "spotify:track:24HI7QnQdANExXzERYFG5X",
+    "artist_country": "Ethiopia"
+  },
+  {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/08oMhAUN23C91R1zltrR6p"
+          },
+          "href": "https://api.spotify.com/v1/artists/08oMhAUN23C91R1zltrR6p",
+          "id": "08oMhAUN23C91R1zltrR6p",
+          "name": "Teddy Afro",
+          "type": "artist",
+          "uri": "spotify:artist:08oMhAUN23C91R1zltrR6p"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/45IZpaDLvRmwbe9w8ICtTW"
+      },
+      "href": "https://api.spotify.com/v1/albums/45IZpaDLvRmwbe9w8ICtTW",
+      "id": "45IZpaDLvRmwbe9w8ICtTW",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b27352fc2861b5740f4fe7b6b045"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e0252fc2861b5740f4fe7b6b045"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d0000485152fc2861b5740f4fe7b6b045"
+        }
+      ],
+      "is_playable": true,
+      "name": "Etorika",
+      "release_date": "2026-04-17",
+      "release_date_precision": "day",
+      "total_tracks": 18,
+      "type": "album",
+      "uri": "spotify:album:45IZpaDLvRmwbe9w8ICtTW"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/08oMhAUN23C91R1zltrR6p"
+        },
+        "href": "https://api.spotify.com/v1/artists/08oMhAUN23C91R1zltrR6p",
+        "id": "08oMhAUN23C91R1zltrR6p",
+        "name": "Teddy Afro",
+        "type": "artist",
+        "uri": "spotify:artist:08oMhAUN23C91R1zltrR6p"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 299302,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "QZWFH2631396"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/3OgblJIfPnkkJnMZgg2jIi"
+    },
+    "href": "https://api.spotify.com/v1/tracks/3OgblJIfPnkkJnMZgg2jIi",
+    "id": "3OgblJIfPnkkJnMZgg2jIi",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Ze Tsedal",
+    "track_number": 14,
+    "type": "track",
+    "uri": "spotify:track:3OgblJIfPnkkJnMZgg2jIi",
+    "artist_country": "Ethiopia"
+  },
+  {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/08oMhAUN23C91R1zltrR6p"
+          },
+          "href": "https://api.spotify.com/v1/artists/08oMhAUN23C91R1zltrR6p",
+          "id": "08oMhAUN23C91R1zltrR6p",
+          "name": "Teddy Afro",
+          "type": "artist",
+          "uri": "spotify:artist:08oMhAUN23C91R1zltrR6p"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/3W9C5ISA5wKeNUDtcYa6nQ"
+      },
+      "href": "https://api.spotify.com/v1/albums/3W9C5ISA5wKeNUDtcYa6nQ",
+      "id": "3W9C5ISA5wKeNUDtcYa6nQ",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b2736c69e6a5a7dc71459819c7a6"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e026c69e6a5a7dc71459819c7a6"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d000048516c69e6a5a7dc71459819c7a6"
+        }
+      ],
+      "is_playable": true,
+      "name": "Abebayewosh Single Collections, Vol. 2",
+      "release_date": "2011-04-01",
+      "release_date_precision": "day",
+      "total_tracks": 11,
+      "type": "album",
+      "uri": "spotify:album:3W9C5ISA5wKeNUDtcYa6nQ"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/08oMhAUN23C91R1zltrR6p"
+        },
+        "href": "https://api.spotify.com/v1/artists/08oMhAUN23C91R1zltrR6p",
+        "id": "08oMhAUN23C91R1zltrR6p",
+        "name": "Teddy Afro",
+        "type": "artist",
+        "uri": "spotify:artist:08oMhAUN23C91R1zltrR6p"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 319921,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "TCAEA1803245"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/2CI3zBceQ96XUiJOW6z68t"
+    },
+    "href": "https://api.spotify.com/v1/tracks/2CI3zBceQ96XUiJOW6z68t",
+    "id": "2CI3zBceQ96XUiJOW6z68t",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Abebayewosh",
+    "track_number": 1,
+    "type": "track",
+    "uri": "spotify:track:2CI3zBceQ96XUiJOW6z68t",
+    "artist_country": "Ethiopia"
+  },
+  {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/08oMhAUN23C91R1zltrR6p"
+          },
+          "href": "https://api.spotify.com/v1/artists/08oMhAUN23C91R1zltrR6p",
+          "id": "08oMhAUN23C91R1zltrR6p",
+          "name": "Teddy Afro",
+          "type": "artist",
+          "uri": "spotify:artist:08oMhAUN23C91R1zltrR6p"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/45IZpaDLvRmwbe9w8ICtTW"
+      },
+      "href": "https://api.spotify.com/v1/albums/45IZpaDLvRmwbe9w8ICtTW",
+      "id": "45IZpaDLvRmwbe9w8ICtTW",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b27352fc2861b5740f4fe7b6b045"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e0252fc2861b5740f4fe7b6b045"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d0000485152fc2861b5740f4fe7b6b045"
+        }
+      ],
+      "is_playable": true,
+      "name": "Etorika",
+      "release_date": "2026-04-17",
+      "release_date_precision": "day",
+      "total_tracks": 18,
+      "type": "album",
+      "uri": "spotify:album:45IZpaDLvRmwbe9w8ICtTW"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/08oMhAUN23C91R1zltrR6p"
+        },
+        "href": "https://api.spotify.com/v1/artists/08oMhAUN23C91R1zltrR6p",
+        "id": "08oMhAUN23C91R1zltrR6p",
+        "name": "Teddy Afro",
+        "type": "artist",
+        "uri": "spotify:artist:08oMhAUN23C91R1zltrR6p"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 236342,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "QZWFH2631392"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/6W9Io07rE9BOrDZQAWWjCq"
+    },
+    "href": "https://api.spotify.com/v1/tracks/6W9Io07rE9BOrDZQAWWjCq",
+    "id": "6W9Io07rE9BOrDZQAWWjCq",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Tayegn",
+    "track_number": 10,
+    "type": "track",
+    "uri": "spotify:track:6W9Io07rE9BOrDZQAWWjCq",
+    "artist_country": "Ethiopia"
+  },
+  {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/08oMhAUN23C91R1zltrR6p"
+          },
+          "href": "https://api.spotify.com/v1/artists/08oMhAUN23C91R1zltrR6p",
+          "id": "08oMhAUN23C91R1zltrR6p",
+          "name": "Teddy Afro",
+          "type": "artist",
+          "uri": "spotify:artist:08oMhAUN23C91R1zltrR6p"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/45IZpaDLvRmwbe9w8ICtTW"
+      },
+      "href": "https://api.spotify.com/v1/albums/45IZpaDLvRmwbe9w8ICtTW",
+      "id": "45IZpaDLvRmwbe9w8ICtTW",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b27352fc2861b5740f4fe7b6b045"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e0252fc2861b5740f4fe7b6b045"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d0000485152fc2861b5740f4fe7b6b045"
+        }
+      ],
+      "is_playable": true,
+      "name": "Etorika",
+      "release_date": "2026-04-17",
+      "release_date_precision": "day",
+      "total_tracks": 18,
+      "type": "album",
+      "uri": "spotify:album:45IZpaDLvRmwbe9w8ICtTW"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/08oMhAUN23C91R1zltrR6p"
+        },
+        "href": "https://api.spotify.com/v1/artists/08oMhAUN23C91R1zltrR6p",
+        "id": "08oMhAUN23C91R1zltrR6p",
+        "name": "Teddy Afro",
+        "type": "artist",
+        "uri": "spotify:artist:08oMhAUN23C91R1zltrR6p"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 325336,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "QZWFH2631387"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/1Fb3ueLohCnOzUQE24gJGv"
+    },
+    "href": "https://api.spotify.com/v1/tracks/1Fb3ueLohCnOzUQE24gJGv",
+    "id": "1Fb3ueLohCnOzUQE24gJGv",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Sememene (GuReggae)",
+    "track_number": 5,
+    "type": "track",
+    "uri": "spotify:track:1Fb3ueLohCnOzUQE24gJGv",
+    "artist_country": "Ethiopia"
+  },
+  {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/08oMhAUN23C91R1zltrR6p"
+          },
+          "href": "https://api.spotify.com/v1/artists/08oMhAUN23C91R1zltrR6p",
+          "id": "08oMhAUN23C91R1zltrR6p",
+          "name": "Teddy Afro",
+          "type": "artist",
+          "uri": "spotify:artist:08oMhAUN23C91R1zltrR6p"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/45IZpaDLvRmwbe9w8ICtTW"
+      },
+      "href": "https://api.spotify.com/v1/albums/45IZpaDLvRmwbe9w8ICtTW",
+      "id": "45IZpaDLvRmwbe9w8ICtTW",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b27352fc2861b5740f4fe7b6b045"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e0252fc2861b5740f4fe7b6b045"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d0000485152fc2861b5740f4fe7b6b045"
+        }
+      ],
+      "is_playable": true,
+      "name": "Etorika",
+      "release_date": "2026-04-17",
+      "release_date_precision": "day",
+      "total_tracks": 18,
+      "type": "album",
+      "uri": "spotify:album:45IZpaDLvRmwbe9w8ICtTW"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/08oMhAUN23C91R1zltrR6p"
+        },
+        "href": "https://api.spotify.com/v1/artists/08oMhAUN23C91R1zltrR6p",
+        "id": "08oMhAUN23C91R1zltrR6p",
+        "name": "Teddy Afro",
+        "type": "artist",
+        "uri": "spotify:artist:08oMhAUN23C91R1zltrR6p"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 226566,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "QZWFH2631386"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/5sji1Zt2WRYLJXARQkqGWY"
+    },
+    "href": "https://api.spotify.com/v1/tracks/5sji1Zt2WRYLJXARQkqGWY",
+    "id": "5sji1Zt2WRYLJXARQkqGWY",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Tewedaj",
+    "track_number": 4,
+    "type": "track",
+    "uri": "spotify:track:5sji1Zt2WRYLJXARQkqGWY",
+    "artist_country": "Ethiopia"
+  },
+  {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/08oMhAUN23C91R1zltrR6p"
+          },
+          "href": "https://api.spotify.com/v1/artists/08oMhAUN23C91R1zltrR6p",
+          "id": "08oMhAUN23C91R1zltrR6p",
+          "name": "Teddy Afro",
+          "type": "artist",
+          "uri": "spotify:artist:08oMhAUN23C91R1zltrR6p"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/45IZpaDLvRmwbe9w8ICtTW"
+      },
+      "href": "https://api.spotify.com/v1/albums/45IZpaDLvRmwbe9w8ICtTW",
+      "id": "45IZpaDLvRmwbe9w8ICtTW",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b27352fc2861b5740f4fe7b6b045"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e0252fc2861b5740f4fe7b6b045"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d0000485152fc2861b5740f4fe7b6b045"
+        }
+      ],
+      "is_playable": true,
+      "name": "Etorika",
+      "release_date": "2026-04-17",
+      "release_date_precision": "day",
+      "total_tracks": 18,
+      "type": "album",
+      "uri": "spotify:album:45IZpaDLvRmwbe9w8ICtTW"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/08oMhAUN23C91R1zltrR6p"
+        },
+        "href": "https://api.spotify.com/v1/artists/08oMhAUN23C91R1zltrR6p",
+        "id": "08oMhAUN23C91R1zltrR6p",
+        "name": "Teddy Afro",
+        "type": "artist",
+        "uri": "spotify:artist:08oMhAUN23C91R1zltrR6p"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 392000,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "QZWFH2631388"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/4YJOW9ikgOFaLB2TN7hHwN"
+    },
+    "href": "https://api.spotify.com/v1/tracks/4YJOW9ikgOFaLB2TN7hHwN",
+    "id": "4YJOW9ikgOFaLB2TN7hHwN",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Tsion Mushraye",
+    "track_number": 6,
+    "type": "track",
+    "uri": "spotify:track:4YJOW9ikgOFaLB2TN7hHwN",
+    "artist_country": "Ethiopia"
+  }
+]

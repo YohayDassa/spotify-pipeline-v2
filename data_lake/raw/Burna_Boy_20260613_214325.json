@@ -1,0 +1,802 @@
+[
+  {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa"
+          },
+          "href": "https://api.spotify.com/v1/artists/3wcj11K77LjEY1PkEazffa",
+          "id": "3wcj11K77LjEY1PkEazffa",
+          "name": "Burna Boy",
+          "type": "artist",
+          "uri": "spotify:artist:3wcj11K77LjEY1PkEazffa"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/34vlTd4355ddD4q9pPsoqF"
+      },
+      "href": "https://api.spotify.com/v1/albums/34vlTd4355ddD4q9pPsoqF",
+      "id": "34vlTd4355ddD4q9pPsoqF",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b27367d03f6be4462873bb395f06"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e0267d03f6be4462873bb395f06"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d0000485167d03f6be4462873bb395f06"
+        }
+      ],
+      "is_playable": true,
+      "name": "African Giant",
+      "release_date": "2019-07-25",
+      "release_date_precision": "day",
+      "total_tracks": 19,
+      "type": "album",
+      "uri": "spotify:album:34vlTd4355ddD4q9pPsoqF"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa"
+        },
+        "href": "https://api.spotify.com/v1/artists/3wcj11K77LjEY1PkEazffa",
+        "id": "3wcj11K77LjEY1PkEazffa",
+        "name": "Burna Boy",
+        "type": "artist",
+        "uri": "spotify:artist:3wcj11K77LjEY1PkEazffa"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 187609,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "USAT21811322"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/7rpWDu9GPlLxbLorYKVys7"
+    },
+    "href": "https://api.spotify.com/v1/tracks/7rpWDu9GPlLxbLorYKVys7",
+    "id": "7rpWDu9GPlLxbLorYKVys7",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Gbona",
+    "track_number": 15,
+    "type": "track",
+    "uri": "spotify:track:7rpWDu9GPlLxbLorYKVys7",
+    "artist_country": "Nigeria"
+  },
+  {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa"
+          },
+          "href": "https://api.spotify.com/v1/artists/3wcj11K77LjEY1PkEazffa",
+          "id": "3wcj11K77LjEY1PkEazffa",
+          "name": "Burna Boy",
+          "type": "artist",
+          "uri": "spotify:artist:3wcj11K77LjEY1PkEazffa"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/6kgDkAupBVRSqbJPUaTJwQ"
+      },
+      "href": "https://api.spotify.com/v1/albums/6kgDkAupBVRSqbJPUaTJwQ",
+      "id": "6kgDkAupBVRSqbJPUaTJwQ",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b273d98e997eaad5f503b9e1f2f2"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e02d98e997eaad5f503b9e1f2f2"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d00004851d98e997eaad5f503b9e1f2f2"
+        }
+      ],
+      "is_playable": true,
+      "name": "Love, Damini",
+      "release_date": "2022-07-07",
+      "release_date_precision": "day",
+      "total_tracks": 19,
+      "type": "album",
+      "uri": "spotify:album:6kgDkAupBVRSqbJPUaTJwQ"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa"
+        },
+        "href": "https://api.spotify.com/v1/artists/3wcj11K77LjEY1PkEazffa",
+        "id": "3wcj11K77LjEY1PkEazffa",
+        "name": "Burna Boy",
+        "type": "artist",
+        "uri": "spotify:artist:3wcj11K77LjEY1PkEazffa"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 172342,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "USAT22204901"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/5YbPxJwPfrj7uswNwoF1pJ"
+    },
+    "href": "https://api.spotify.com/v1/tracks/5YbPxJwPfrj7uswNwoF1pJ",
+    "id": "5YbPxJwPfrj7uswNwoF1pJ",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Last Last",
+    "track_number": 7,
+    "type": "track",
+    "uri": "spotify:track:5YbPxJwPfrj7uswNwoF1pJ",
+    "artist_country": "Nigeria"
+  },
+  {
+    "album": {
+      "album_type": "single",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/0EmeFodog0BfCgMzAIvKQp"
+          },
+          "href": "https://api.spotify.com/v1/artists/0EmeFodog0BfCgMzAIvKQp",
+          "id": "0EmeFodog0BfCgMzAIvKQp",
+          "name": "Shakira",
+          "type": "artist",
+          "uri": "spotify:artist:0EmeFodog0BfCgMzAIvKQp"
+        },
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa"
+          },
+          "href": "https://api.spotify.com/v1/artists/3wcj11K77LjEY1PkEazffa",
+          "id": "3wcj11K77LjEY1PkEazffa",
+          "name": "Burna Boy",
+          "type": "artist",
+          "uri": "spotify:artist:3wcj11K77LjEY1PkEazffa"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/2eeufspLkAubwTJfOGSrI8"
+      },
+      "href": "https://api.spotify.com/v1/albums/2eeufspLkAubwTJfOGSrI8",
+      "id": "2eeufspLkAubwTJfOGSrI8",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b27303cadf1b3fe324c1dc710ed4"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e0203cadf1b3fe324c1dc710ed4"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d0000485103cadf1b3fe324c1dc710ed4"
+        }
+      ],
+      "is_playable": true,
+      "name": "Dai Dai",
+      "release_date": "2026-05-14",
+      "release_date_precision": "day",
+      "total_tracks": 1,
+      "type": "album",
+      "uri": "spotify:album:2eeufspLkAubwTJfOGSrI8"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/0EmeFodog0BfCgMzAIvKQp"
+        },
+        "href": "https://api.spotify.com/v1/artists/0EmeFodog0BfCgMzAIvKQp",
+        "id": "0EmeFodog0BfCgMzAIvKQp",
+        "name": "Shakira",
+        "type": "artist",
+        "uri": "spotify:artist:0EmeFodog0BfCgMzAIvKQp"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa"
+        },
+        "href": "https://api.spotify.com/v1/artists/3wcj11K77LjEY1PkEazffa",
+        "id": "3wcj11K77LjEY1PkEazffa",
+        "name": "Burna Boy",
+        "type": "artist",
+        "uri": "spotify:artist:3wcj11K77LjEY1PkEazffa"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 223448,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "USQX92602558"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/0kosUz0jePvjiz4ctmR6wL"
+    },
+    "href": "https://api.spotify.com/v1/tracks/0kosUz0jePvjiz4ctmR6wL",
+    "id": "0kosUz0jePvjiz4ctmR6wL",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Dai Dai",
+    "track_number": 1,
+    "type": "track",
+    "uri": "spotify:track:0kosUz0jePvjiz4ctmR6wL",
+    "artist_country": "Nigeria"
+  },
+  {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa"
+          },
+          "href": "https://api.spotify.com/v1/artists/3wcj11K77LjEY1PkEazffa",
+          "id": "3wcj11K77LjEY1PkEazffa",
+          "name": "Burna Boy",
+          "type": "artist",
+          "uri": "spotify:artist:3wcj11K77LjEY1PkEazffa"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/34vlTd4355ddD4q9pPsoqF"
+      },
+      "href": "https://api.spotify.com/v1/albums/34vlTd4355ddD4q9pPsoqF",
+      "id": "34vlTd4355ddD4q9pPsoqF",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b27367d03f6be4462873bb395f06"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e0267d03f6be4462873bb395f06"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d0000485167d03f6be4462873bb395f06"
+        }
+      ],
+      "is_playable": true,
+      "name": "African Giant",
+      "release_date": "2019-07-25",
+      "release_date_precision": "day",
+      "total_tracks": 19,
+      "type": "album",
+      "uri": "spotify:album:34vlTd4355ddD4q9pPsoqF"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa"
+        },
+        "href": "https://api.spotify.com/v1/artists/3wcj11K77LjEY1PkEazffa",
+        "id": "3wcj11K77LjEY1PkEazffa",
+        "name": "Burna Boy",
+        "type": "artist",
+        "uri": "spotify:artist:3wcj11K77LjEY1PkEazffa"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 185898,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "USAT21812249"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/1PoJXULCvl03b1fiZmMxmd"
+    },
+    "href": "https://api.spotify.com/v1/tracks/1PoJXULCvl03b1fiZmMxmd",
+    "id": "1PoJXULCvl03b1fiZmMxmd",
+    "is_local": false,
+    "is_playable": true,
+    "name": "On the Low",
+    "track_number": 16,
+    "type": "track",
+    "uri": "spotify:track:1PoJXULCvl03b1fiZmMxmd",
+    "artist_country": "Nigeria"
+  },
+  {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa"
+          },
+          "href": "https://api.spotify.com/v1/artists/3wcj11K77LjEY1PkEazffa",
+          "id": "3wcj11K77LjEY1PkEazffa",
+          "name": "Burna Boy",
+          "type": "artist",
+          "uri": "spotify:artist:3wcj11K77LjEY1PkEazffa"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/1JzjwUKkPsdHg1SQ7qa5hc"
+      },
+      "href": "https://api.spotify.com/v1/albums/1JzjwUKkPsdHg1SQ7qa5hc",
+      "id": "1JzjwUKkPsdHg1SQ7qa5hc",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b273c361f3720bafc0da36f14d96"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e02c361f3720bafc0da36f14d96"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d00004851c361f3720bafc0da36f14d96"
+        }
+      ],
+      "is_playable": true,
+      "name": "I Told Them...",
+      "release_date": "2023-08-24",
+      "release_date_precision": "day",
+      "total_tracks": 15,
+      "type": "album",
+      "uri": "spotify:album:1JzjwUKkPsdHg1SQ7qa5hc"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa"
+        },
+        "href": "https://api.spotify.com/v1/artists/3wcj11K77LjEY1PkEazffa",
+        "id": "3wcj11K77LjEY1PkEazffa",
+        "name": "Burna Boy",
+        "type": "artist",
+        "uri": "spotify:artist:3wcj11K77LjEY1PkEazffa"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 153346,
+    "explicit": true,
+    "external_ids": {
+      "isrc": "USAT22307528"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/4RoKNqyZ9622tcAeNPNv5k"
+    },
+    "href": "https://api.spotify.com/v1/tracks/4RoKNqyZ9622tcAeNPNv5k",
+    "id": "4RoKNqyZ9622tcAeNPNv5k",
+    "is_local": false,
+    "is_playable": true,
+    "name": "City Boys",
+    "track_number": 10,
+    "type": "track",
+    "uri": "spotify:track:4RoKNqyZ9622tcAeNPNv5k",
+    "artist_country": "Nigeria"
+  },
+  {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa"
+          },
+          "href": "https://api.spotify.com/v1/artists/3wcj11K77LjEY1PkEazffa",
+          "id": "3wcj11K77LjEY1PkEazffa",
+          "name": "Burna Boy",
+          "type": "artist",
+          "uri": "spotify:artist:3wcj11K77LjEY1PkEazffa"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/26du6obYLeY1vf6xIJ1l0D"
+      },
+      "href": "https://api.spotify.com/v1/albums/26du6obYLeY1vf6xIJ1l0D",
+      "id": "26du6obYLeY1vf6xIJ1l0D",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b2738bbbda6360f9898d291ef8ff"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e028bbbda6360f9898d291ef8ff"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d000048518bbbda6360f9898d291ef8ff"
+        }
+      ],
+      "is_playable": true,
+      "name": "Outside",
+      "release_date": "2018-01-26",
+      "release_date_precision": "day",
+      "total_tracks": 12,
+      "type": "album",
+      "uri": "spotify:album:26du6obYLeY1vf6xIJ1l0D"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa"
+        },
+        "href": "https://api.spotify.com/v1/artists/3wcj11K77LjEY1PkEazffa",
+        "id": "3wcj11K77LjEY1PkEazffa",
+        "name": "Burna Boy",
+        "type": "artist",
+        "uri": "spotify:artist:3wcj11K77LjEY1PkEazffa"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 231618,
+    "explicit": true,
+    "external_ids": {
+      "isrc": "USAT21800327"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/3FskQrDXcY24ur2fCvz35O"
+    },
+    "href": "https://api.spotify.com/v1/tracks/3FskQrDXcY24ur2fCvz35O",
+    "id": "3FskQrDXcY24ur2fCvz35O",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Ye",
+    "track_number": 6,
+    "type": "track",
+    "uri": "spotify:track:3FskQrDXcY24ur2fCvz35O",
+    "artist_country": "Nigeria"
+  },
+  {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa"
+          },
+          "href": "https://api.spotify.com/v1/artists/3wcj11K77LjEY1PkEazffa",
+          "id": "3wcj11K77LjEY1PkEazffa",
+          "name": "Burna Boy",
+          "type": "artist",
+          "uri": "spotify:artist:3wcj11K77LjEY1PkEazffa"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/6kgDkAupBVRSqbJPUaTJwQ"
+      },
+      "href": "https://api.spotify.com/v1/albums/6kgDkAupBVRSqbJPUaTJwQ",
+      "id": "6kgDkAupBVRSqbJPUaTJwQ",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b273d98e997eaad5f503b9e1f2f2"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e02d98e997eaad5f503b9e1f2f2"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d00004851d98e997eaad5f503b9e1f2f2"
+        }
+      ],
+      "is_playable": true,
+      "name": "Love, Damini",
+      "release_date": "2022-07-07",
+      "release_date_precision": "day",
+      "total_tracks": 19,
+      "type": "album",
+      "uri": "spotify:album:6kgDkAupBVRSqbJPUaTJwQ"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa"
+        },
+        "href": "https://api.spotify.com/v1/artists/3wcj11K77LjEY1PkEazffa",
+        "id": "3wcj11K77LjEY1PkEazffa",
+        "name": "Burna Boy",
+        "type": "artist",
+        "uri": "spotify:artist:3wcj11K77LjEY1PkEazffa"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 216991,
+    "explicit": true,
+    "external_ids": {
+      "isrc": "USAT22205418"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/5hVjoL3sHepZROri63wBxP"
+    },
+    "href": "https://api.spotify.com/v1/tracks/5hVjoL3sHepZROri63wBxP",
+    "id": "5hVjoL3sHepZROri63wBxP",
+    "is_local": false,
+    "is_playable": true,
+    "name": "It's Plenty",
+    "track_number": 9,
+    "type": "track",
+    "uri": "spotify:track:5hVjoL3sHepZROri63wBxP",
+    "artist_country": "Nigeria"
+  },
+  {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/6Ip8FS7vWT1uKkJSweANQK"
+          },
+          "href": "https://api.spotify.com/v1/artists/6Ip8FS7vWT1uKkJSweANQK",
+          "id": "6Ip8FS7vWT1uKkJSweANQK",
+          "name": "Dave",
+          "type": "artist",
+          "uri": "spotify:artist:6Ip8FS7vWT1uKkJSweANQK"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/4LU4HbH4wC2pW40UT6mnPv"
+      },
+      "href": "https://api.spotify.com/v1/albums/4LU4HbH4wC2pW40UT6mnPv",
+      "id": "4LU4HbH4wC2pW40UT6mnPv",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b273565f69a950084775df6a4e77"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e02565f69a950084775df6a4e77"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d00004851565f69a950084775df6a4e77"
+        }
+      ],
+      "is_playable": true,
+      "name": "PSYCHODRAMA",
+      "release_date": "2019-03-08",
+      "release_date_precision": "day",
+      "total_tracks": 11,
+      "type": "album",
+      "uri": "spotify:album:4LU4HbH4wC2pW40UT6mnPv"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/6Ip8FS7vWT1uKkJSweANQK"
+        },
+        "href": "https://api.spotify.com/v1/artists/6Ip8FS7vWT1uKkJSweANQK",
+        "id": "6Ip8FS7vWT1uKkJSweANQK",
+        "name": "Dave",
+        "type": "artist",
+        "uri": "spotify:artist:6Ip8FS7vWT1uKkJSweANQK"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa"
+        },
+        "href": "https://api.spotify.com/v1/artists/3wcj11K77LjEY1PkEazffa",
+        "id": "3wcj11K77LjEY1PkEazffa",
+        "name": "Burna Boy",
+        "type": "artist",
+        "uri": "spotify:artist:3wcj11K77LjEY1PkEazffa"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 241293,
+    "explicit": true,
+    "external_ids": {
+      "isrc": "GBUM71900578"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/6KFWubocLBhrLs31RpEdR9"
+    },
+    "href": "https://api.spotify.com/v1/tracks/6KFWubocLBhrLs31RpEdR9",
+    "id": "6KFWubocLBhrLs31RpEdR9",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Location (feat. Burna Boy)",
+    "track_number": 5,
+    "type": "track",
+    "uri": "spotify:track:6KFWubocLBhrLs31RpEdR9",
+    "artist_country": "Nigeria"
+  },
+  {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/2hlmm7s2ICUX0LVIhVFlZQ"
+          },
+          "href": "https://api.spotify.com/v1/artists/2hlmm7s2ICUX0LVIhVFlZQ",
+          "id": "2hlmm7s2ICUX0LVIhVFlZQ",
+          "name": "Gunna",
+          "type": "artist",
+          "uri": "spotify:artist:2hlmm7s2ICUX0LVIhVFlZQ"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/6l2aad6LJghHkbd0KX1f7w"
+      },
+      "href": "https://api.spotify.com/v1/albums/6l2aad6LJghHkbd0KX1f7w",
+      "id": "6l2aad6LJghHkbd0KX1f7w",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b27303a253cffd6d9e556ef4eec5"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e0203a253cffd6d9e556ef4eec5"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d0000485103a253cffd6d9e556ef4eec5"
+        }
+      ],
+      "is_playable": true,
+      "name": "The Last Wun",
+      "release_date": "2025-08-08",
+      "release_date_precision": "day",
+      "total_tracks": 25,
+      "type": "album",
+      "uri": "spotify:album:6l2aad6LJghHkbd0KX1f7w"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/2hlmm7s2ICUX0LVIhVFlZQ"
+        },
+        "href": "https://api.spotify.com/v1/artists/2hlmm7s2ICUX0LVIhVFlZQ",
+        "id": "2hlmm7s2ICUX0LVIhVFlZQ",
+        "name": "Gunna",
+        "type": "artist",
+        "uri": "spotify:artist:2hlmm7s2ICUX0LVIhVFlZQ"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa"
+        },
+        "href": "https://api.spotify.com/v1/artists/3wcj11K77LjEY1PkEazffa",
+        "id": "3wcj11K77LjEY1PkEazffa",
+        "name": "Burna Boy",
+        "type": "artist",
+        "uri": "spotify:artist:3wcj11K77LjEY1PkEazffa"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 184440,
+    "explicit": true,
+    "external_ids": {
+      "isrc": "USAT22505814"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/0WsC4ETIXyiHDMXRaPMvKe"
+    },
+    "href": "https://api.spotify.com/v1/tracks/0WsC4ETIXyiHDMXRaPMvKe",
+    "id": "0WsC4ETIXyiHDMXRaPMvKe",
+    "is_local": false,
+    "is_playable": true,
+    "name": "wgft (feat. Burna Boy)",
+    "track_number": 9,
+    "type": "track",
+    "uri": "spotify:track:0WsC4ETIXyiHDMXRaPMvKe",
+    "artist_country": "Nigeria"
+  },
+  {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/1IAEef07H0fd9aA8aUHUlL"
+          },
+          "href": "https://api.spotify.com/v1/artists/1IAEef07H0fd9aA8aUHUlL",
+          "id": "1IAEef07H0fd9aA8aUHUlL",
+          "name": "Omer Adam",
+          "type": "artist",
+          "uri": "spotify:artist:1IAEef07H0fd9aA8aUHUlL"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/0jcuylGpmKfQxQFirBkN6F"
+      },
+      "href": "https://api.spotify.com/v1/albums/0jcuylGpmKfQxQFirBkN6F",
+      "id": "0jcuylGpmKfQxQFirBkN6F",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b2732b17e1a552e595e62027c79b"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e022b17e1a552e595e62027c79b"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d000048512b17e1a552e595e62027c79b"
+        }
+      ],
+      "is_playable": true,
+      "name": "חלק מהנצח",
+      "release_date": "2026-02-19",
+      "release_date_precision": "day",
+      "total_tracks": 17,
+      "type": "album",
+      "uri": "spotify:album:0jcuylGpmKfQxQFirBkN6F"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/1IAEef07H0fd9aA8aUHUlL"
+        },
+        "href": "https://api.spotify.com/v1/artists/1IAEef07H0fd9aA8aUHUlL",
+        "id": "1IAEef07H0fd9aA8aUHUlL",
+        "name": "Omer Adam",
+        "type": "artist",
+        "uri": "spotify:artist:1IAEef07H0fd9aA8aUHUlL"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 212737,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "IL1012600625"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/6jG3OmapjEN38Q1UCA6CJI"
+    },
+    "href": "https://api.spotify.com/v1/tracks/6jG3OmapjEN38Q1UCA6CJI",
+    "id": "6jG3OmapjEN38Q1UCA6CJI",
+    "is_local": false,
+    "is_playable": true,
+    "name": "אורות כחולים",
+    "track_number": 4,
+    "type": "track",
+    "uri": "spotify:track:6jG3OmapjEN38Q1UCA6CJI",
+    "artist_country": "Nigeria"
+  }
+]

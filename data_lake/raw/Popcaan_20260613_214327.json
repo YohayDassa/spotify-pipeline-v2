@@ -1,0 +1,792 @@
+[
+  {
+    "album": {
+      "album_type": "single",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/62DmErcU7dqZbJaDqwsqzR"
+          },
+          "href": "https://api.spotify.com/v1/artists/62DmErcU7dqZbJaDqwsqzR",
+          "id": "62DmErcU7dqZbJaDqwsqzR",
+          "name": "Popcaan",
+          "type": "artist",
+          "uri": "spotify:artist:62DmErcU7dqZbJaDqwsqzR"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/3dbDhLa65ItnO8LaTQuStP"
+      },
+      "href": "https://api.spotify.com/v1/albums/3dbDhLa65ItnO8LaTQuStP",
+      "id": "3dbDhLa65ItnO8LaTQuStP",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b2735f22f79c56887679a3c0b62a"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e025f22f79c56887679a3c0b62a"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d000048515f22f79c56887679a3c0b62a"
+        }
+      ],
+      "is_playable": true,
+      "name": "Baby Yuh Tight",
+      "release_date": "2019-07-03",
+      "release_date_precision": "day",
+      "total_tracks": 1,
+      "type": "album",
+      "uri": "spotify:album:3dbDhLa65ItnO8LaTQuStP"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/62DmErcU7dqZbJaDqwsqzR"
+        },
+        "href": "https://api.spotify.com/v1/artists/62DmErcU7dqZbJaDqwsqzR",
+        "id": "62DmErcU7dqZbJaDqwsqzR",
+        "name": "Popcaan",
+        "type": "artist",
+        "uri": "spotify:artist:62DmErcU7dqZbJaDqwsqzR"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 185000,
+    "explicit": true,
+    "external_ids": {
+      "isrc": "JMA271905120"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/0XIhbAsB8tFEWWW4vVXLUo"
+    },
+    "href": "https://api.spotify.com/v1/tracks/0XIhbAsB8tFEWWW4vVXLUo",
+    "id": "0XIhbAsB8tFEWWW4vVXLUo",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Baby Yuh Tight",
+    "track_number": 1,
+    "type": "track",
+    "uri": "spotify:track:0XIhbAsB8tFEWWW4vVXLUo",
+    "artist_country": "Jamaica"
+  },
+  {
+    "album": {
+      "album_type": "compilation",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of"
+          },
+          "href": "https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of",
+          "id": "0LyfQWJT6nXafLPZqxe9Of",
+          "name": "Various Artists",
+          "type": "artist",
+          "uri": "spotify:artist:0LyfQWJT6nXafLPZqxe9Of"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/505JbtQqJiVeGVYR8BN9OL"
+      },
+      "href": "https://api.spotify.com/v1/albums/505JbtQqJiVeGVYR8BN9OL",
+      "id": "505JbtQqJiVeGVYR8BN9OL",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b273e24f91c2ac3eea3d398a1a8d"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e02e24f91c2ac3eea3d398a1a8d"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d00004851e24f91c2ac3eea3d398a1a8d"
+        }
+      ],
+      "is_playable": true,
+      "name": "Work Permit Riddim",
+      "release_date": "2014-05-20",
+      "release_date_precision": "day",
+      "total_tracks": 10,
+      "type": "album",
+      "uri": "spotify:album:505JbtQqJiVeGVYR8BN9OL"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/62DmErcU7dqZbJaDqwsqzR"
+        },
+        "href": "https://api.spotify.com/v1/artists/62DmErcU7dqZbJaDqwsqzR",
+        "id": "62DmErcU7dqZbJaDqwsqzR",
+        "name": "Popcaan",
+        "type": "artist",
+        "uri": "spotify:artist:62DmErcU7dqZbJaDqwsqzR"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 185400,
+    "explicit": true,
+    "external_ids": {
+      "isrc": "JMF581400003"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/1eNOnwpluYFogJuD0eDp4U"
+    },
+    "href": "https://api.spotify.com/v1/tracks/1eNOnwpluYFogJuD0eDp4U",
+    "id": "1eNOnwpluYFogJuD0eDp4U",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Fall In Love",
+    "track_number": 2,
+    "type": "track",
+    "uri": "spotify:track:1eNOnwpluYFogJuD0eDp4U",
+    "artist_country": "Jamaica"
+  },
+  {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/62DmErcU7dqZbJaDqwsqzR"
+          },
+          "href": "https://api.spotify.com/v1/artists/62DmErcU7dqZbJaDqwsqzR",
+          "id": "62DmErcU7dqZbJaDqwsqzR",
+          "name": "Popcaan",
+          "type": "artist",
+          "uri": "spotify:artist:62DmErcU7dqZbJaDqwsqzR"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/0xAUnt43o2FfxIpVFusIOq"
+      },
+      "href": "https://api.spotify.com/v1/albums/0xAUnt43o2FfxIpVFusIOq",
+      "id": "0xAUnt43o2FfxIpVFusIOq",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b273fab2da38d9de3041761b0ee4"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e02fab2da38d9de3041761b0ee4"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d00004851fab2da38d9de3041761b0ee4"
+        }
+      ],
+      "is_playable": true,
+      "name": "Forever",
+      "release_date": "2018-07-20",
+      "release_date_precision": "day",
+      "total_tracks": 17,
+      "type": "album",
+      "uri": "spotify:album:0xAUnt43o2FfxIpVFusIOq"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/62DmErcU7dqZbJaDqwsqzR"
+        },
+        "href": "https://api.spotify.com/v1/artists/62DmErcU7dqZbJaDqwsqzR",
+        "id": "62DmErcU7dqZbJaDqwsqzR",
+        "name": "Popcaan",
+        "type": "artist",
+        "uri": "spotify:artist:62DmErcU7dqZbJaDqwsqzR"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 215776,
+    "explicit": true,
+    "external_ids": {
+      "isrc": "US6KA1800388"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/5Ea6VaQFplATEu2biAQdlB"
+    },
+    "href": "https://api.spotify.com/v1/tracks/5Ea6VaQFplATEu2biAQdlB",
+    "id": "5Ea6VaQFplATEu2biAQdlB",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Silence",
+    "track_number": 1,
+    "type": "track",
+    "uri": "spotify:track:5Ea6VaQFplATEu2biAQdlB",
+    "artist_country": "Jamaica"
+  },
+  {
+    "album": {
+      "album_type": "single",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/62DmErcU7dqZbJaDqwsqzR"
+          },
+          "href": "https://api.spotify.com/v1/artists/62DmErcU7dqZbJaDqwsqzR",
+          "id": "62DmErcU7dqZbJaDqwsqzR",
+          "name": "Popcaan",
+          "type": "artist",
+          "uri": "spotify:artist:62DmErcU7dqZbJaDqwsqzR"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/2pRgXOyQ265lBOhscWDrgz"
+      },
+      "href": "https://api.spotify.com/v1/albums/2pRgXOyQ265lBOhscWDrgz",
+      "id": "2pRgXOyQ265lBOhscWDrgz",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b2738fdabe2f176077e4d65d5f4f"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e028fdabe2f176077e4d65d5f4f"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d000048518fdabe2f176077e4d65d5f4f"
+        }
+      ],
+      "is_playable": true,
+      "name": "Mamakita",
+      "release_date": "2020-03-27",
+      "release_date_precision": "day",
+      "total_tracks": 2,
+      "type": "album",
+      "uri": "spotify:album:2pRgXOyQ265lBOhscWDrgz"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/62DmErcU7dqZbJaDqwsqzR"
+        },
+        "href": "https://api.spotify.com/v1/artists/62DmErcU7dqZbJaDqwsqzR",
+        "id": "62DmErcU7dqZbJaDqwsqzR",
+        "name": "Popcaan",
+        "type": "artist",
+        "uri": "spotify:artist:62DmErcU7dqZbJaDqwsqzR"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 201599,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "JMA272002690"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/3UgknEx2cYBIlHkLKFaf5O"
+    },
+    "href": "https://api.spotify.com/v1/tracks/3UgknEx2cYBIlHkLKFaf5O",
+    "id": "3UgknEx2cYBIlHkLKFaf5O",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Mamakita",
+    "track_number": 1,
+    "type": "track",
+    "uri": "spotify:track:3UgknEx2cYBIlHkLKFaf5O",
+    "artist_country": "Jamaica"
+  },
+  {
+    "album": {
+      "album_type": "single",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/62DmErcU7dqZbJaDqwsqzR"
+          },
+          "href": "https://api.spotify.com/v1/artists/62DmErcU7dqZbJaDqwsqzR",
+          "id": "62DmErcU7dqZbJaDqwsqzR",
+          "name": "Popcaan",
+          "type": "artist",
+          "uri": "spotify:artist:62DmErcU7dqZbJaDqwsqzR"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/2n9E00mcUGhx68j2dIMm2q"
+      },
+      "href": "https://api.spotify.com/v1/albums/2n9E00mcUGhx68j2dIMm2q",
+      "id": "2n9E00mcUGhx68j2dIMm2q",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b273f85d2f3dd5019f740fdb707d"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e02f85d2f3dd5019f740fdb707d"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d00004851f85d2f3dd5019f740fdb707d"
+        }
+      ],
+      "is_playable": true,
+      "name": "My Type",
+      "release_date": "2018-03-09",
+      "release_date_precision": "day",
+      "total_tracks": 2,
+      "type": "album",
+      "uri": "spotify:album:2n9E00mcUGhx68j2dIMm2q"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/62DmErcU7dqZbJaDqwsqzR"
+        },
+        "href": "https://api.spotify.com/v1/artists/62DmErcU7dqZbJaDqwsqzR",
+        "id": "62DmErcU7dqZbJaDqwsqzR",
+        "name": "Popcaan",
+        "type": "artist",
+        "uri": "spotify:artist:62DmErcU7dqZbJaDqwsqzR"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 185000,
+    "explicit": true,
+    "external_ids": {
+      "isrc": "JMA271800613"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/0JTTZi8rHibc9NVBkrXzRR"
+    },
+    "href": "https://api.spotify.com/v1/tracks/0JTTZi8rHibc9NVBkrXzRR",
+    "id": "0JTTZi8rHibc9NVBkrXzRR",
+    "is_local": false,
+    "is_playable": true,
+    "name": "My Type",
+    "track_number": 2,
+    "type": "track",
+    "uri": "spotify:track:0JTTZi8rHibc9NVBkrXzRR",
+    "artist_country": "Jamaica"
+  },
+  {
+    "album": {
+      "album_type": "single",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/62DmErcU7dqZbJaDqwsqzR"
+          },
+          "href": "https://api.spotify.com/v1/artists/62DmErcU7dqZbJaDqwsqzR",
+          "id": "62DmErcU7dqZbJaDqwsqzR",
+          "name": "Popcaan",
+          "type": "artist",
+          "uri": "spotify:artist:62DmErcU7dqZbJaDqwsqzR"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/09pESGCreuRO6zGh6Sfloy"
+      },
+      "href": "https://api.spotify.com/v1/albums/09pESGCreuRO6zGh6Sfloy",
+      "id": "09pESGCreuRO6zGh6Sfloy",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b2738009ee2c940e6d3b4df2f302"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e028009ee2c940e6d3b4df2f302"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d000048518009ee2c940e6d3b4df2f302"
+        }
+      ],
+      "is_playable": true,
+      "name": "Family",
+      "release_date": "2017-10-30",
+      "release_date_precision": "day",
+      "total_tracks": 2,
+      "type": "album",
+      "uri": "spotify:album:09pESGCreuRO6zGh6Sfloy"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/62DmErcU7dqZbJaDqwsqzR"
+        },
+        "href": "https://api.spotify.com/v1/artists/62DmErcU7dqZbJaDqwsqzR",
+        "id": "62DmErcU7dqZbJaDqwsqzR",
+        "name": "Popcaan",
+        "type": "artist",
+        "uri": "spotify:artist:62DmErcU7dqZbJaDqwsqzR"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 201869,
+    "explicit": true,
+    "external_ids": {
+      "isrc": "USQY51791230"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/1YRzgVYXnobOo68q4F6DEE"
+    },
+    "href": "https://api.spotify.com/v1/tracks/1YRzgVYXnobOo68q4F6DEE",
+    "id": "1YRzgVYXnobOo68q4F6DEE",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Family",
+    "track_number": 1,
+    "type": "track",
+    "uri": "spotify:track:1YRzgVYXnobOo68q4F6DEE",
+    "artist_country": "Jamaica"
+  },
+  {
+    "album": {
+      "album_type": "single",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/62DmErcU7dqZbJaDqwsqzR"
+          },
+          "href": "https://api.spotify.com/v1/artists/62DmErcU7dqZbJaDqwsqzR",
+          "id": "62DmErcU7dqZbJaDqwsqzR",
+          "name": "Popcaan",
+          "type": "artist",
+          "uri": "spotify:artist:62DmErcU7dqZbJaDqwsqzR"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/0xYKErJkWgfurZHmZo0blf"
+      },
+      "href": "https://api.spotify.com/v1/albums/0xYKErJkWgfurZHmZo0blf",
+      "id": "0xYKErJkWgfurZHmZo0blf",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b27310ce6f3c1d33b7df30228b27"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e0210ce6f3c1d33b7df30228b27"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d0000485110ce6f3c1d33b7df30228b27"
+        }
+      ],
+      "is_playable": true,
+      "name": "Only Man She Want",
+      "release_date": "2011-11-08",
+      "release_date_precision": "day",
+      "total_tracks": 1,
+      "type": "album",
+      "uri": "spotify:album:0xYKErJkWgfurZHmZo0blf"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/62DmErcU7dqZbJaDqwsqzR"
+        },
+        "href": "https://api.spotify.com/v1/artists/62DmErcU7dqZbJaDqwsqzR",
+        "id": "62DmErcU7dqZbJaDqwsqzR",
+        "name": "Popcaan",
+        "type": "artist",
+        "uri": "spotify:artist:62DmErcU7dqZbJaDqwsqzR"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 205560,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "USQY51187210"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/5tdl56mOgdZeY6RNF5jLwT"
+    },
+    "href": "https://api.spotify.com/v1/tracks/5tdl56mOgdZeY6RNF5jLwT",
+    "id": "5tdl56mOgdZeY6RNF5jLwT",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Only Man She Want",
+    "track_number": 1,
+    "type": "track",
+    "uri": "spotify:track:5tdl56mOgdZeY6RNF5jLwT",
+    "artist_country": "Jamaica"
+  },
+  {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/62DmErcU7dqZbJaDqwsqzR"
+          },
+          "href": "https://api.spotify.com/v1/artists/62DmErcU7dqZbJaDqwsqzR",
+          "id": "62DmErcU7dqZbJaDqwsqzR",
+          "name": "Popcaan",
+          "type": "artist",
+          "uri": "spotify:artist:62DmErcU7dqZbJaDqwsqzR"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/3iZe5yKemYO68gNG9hQ33C"
+      },
+      "href": "https://api.spotify.com/v1/albums/3iZe5yKemYO68gNG9hQ33C",
+      "id": "3iZe5yKemYO68gNG9hQ33C",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b2731f3827ae627e831883bf0f7f"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e021f3827ae627e831883bf0f7f"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d000048511f3827ae627e831883bf0f7f"
+        }
+      ],
+      "is_playable": true,
+      "name": "Where We Come From",
+      "release_date": "2014-06-10",
+      "release_date_precision": "day",
+      "total_tracks": 13,
+      "type": "album",
+      "uri": "spotify:album:3iZe5yKemYO68gNG9hQ33C"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/62DmErcU7dqZbJaDqwsqzR"
+        },
+        "href": "https://api.spotify.com/v1/artists/62DmErcU7dqZbJaDqwsqzR",
+        "id": "62DmErcU7dqZbJaDqwsqzR",
+        "name": "Popcaan",
+        "type": "artist",
+        "uri": "spotify:artist:62DmErcU7dqZbJaDqwsqzR"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 220617,
+    "explicit": true,
+    "external_ids": {
+      "isrc": "US6KA1400228"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/0mfpp9F6KZUKjPzSQKlCjP"
+    },
+    "href": "https://api.spotify.com/v1/tracks/0mfpp9F6KZUKjPzSQKlCjP",
+    "id": "0mfpp9F6KZUKjPzSQKlCjP",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Love Yuh Bad",
+    "track_number": 4,
+    "type": "track",
+    "uri": "spotify:track:0mfpp9F6KZUKjPzSQKlCjP",
+    "artist_country": "Jamaica"
+  },
+  {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/62DmErcU7dqZbJaDqwsqzR"
+          },
+          "href": "https://api.spotify.com/v1/artists/62DmErcU7dqZbJaDqwsqzR",
+          "id": "62DmErcU7dqZbJaDqwsqzR",
+          "name": "Popcaan",
+          "type": "artist",
+          "uri": "spotify:artist:62DmErcU7dqZbJaDqwsqzR"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/0fwiBiv1i0rJzdJGCaHVJi"
+      },
+      "href": "https://api.spotify.com/v1/albums/0fwiBiv1i0rJzdJGCaHVJi",
+      "id": "0fwiBiv1i0rJzdJGCaHVJi",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b273e0891fd9b9c83a974645c467"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e02e0891fd9b9c83a974645c467"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d00004851e0891fd9b9c83a974645c467"
+        }
+      ],
+      "is_playable": true,
+      "name": "FIXTAPE",
+      "release_date": "2020-08-07",
+      "release_date_precision": "day",
+      "total_tracks": 19,
+      "type": "album",
+      "uri": "spotify:album:0fwiBiv1i0rJzdJGCaHVJi"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/62DmErcU7dqZbJaDqwsqzR"
+        },
+        "href": "https://api.spotify.com/v1/artists/62DmErcU7dqZbJaDqwsqzR",
+        "id": "62DmErcU7dqZbJaDqwsqzR",
+        "name": "Popcaan",
+        "type": "artist",
+        "uri": "spotify:artist:62DmErcU7dqZbJaDqwsqzR"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
+        },
+        "href": "https://api.spotify.com/v1/artists/3TVXtAsR1Inumwj472S9r4",
+        "id": "3TVXtAsR1Inumwj472S9r4",
+        "name": "Drake",
+        "type": "artist",
+        "uri": "spotify:artist:3TVXtAsR1Inumwj472S9r4"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/2HPaUgqeutzr3jx5a9WyDV"
+        },
+        "href": "https://api.spotify.com/v1/artists/2HPaUgqeutzr3jx5a9WyDV",
+        "id": "2HPaUgqeutzr3jx5a9WyDV",
+        "name": "PARTYNEXTDOOR",
+        "type": "artist",
+        "uri": "spotify:artist:2HPaUgqeutzr3jx5a9WyDV"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 259651,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "USWB12002918"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/27g5G3TW90FSm3YxclYpAs"
+    },
+    "href": "https://api.spotify.com/v1/tracks/27g5G3TW90FSm3YxclYpAs",
+    "id": "27g5G3TW90FSm3YxclYpAs",
+    "is_local": false,
+    "is_playable": true,
+    "name": "TWIST & TURN (feat. Drake & PARTYNEXTDOOR)",
+    "track_number": 4,
+    "type": "track",
+    "uri": "spotify:track:27g5G3TW90FSm3YxclYpAs",
+    "artist_country": "Jamaica"
+  },
+  {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
+          },
+          "href": "https://api.spotify.com/v1/artists/3TVXtAsR1Inumwj472S9r4",
+          "id": "3TVXtAsR1Inumwj472S9r4",
+          "name": "Drake",
+          "type": "artist",
+          "uri": "spotify:artist:3TVXtAsR1Inumwj472S9r4"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/71yBvOeRZ9os9LYFEy9eOk"
+      },
+      "href": "https://api.spotify.com/v1/albums/71yBvOeRZ9os9LYFEy9eOk",
+      "id": "71yBvOeRZ9os9LYFEy9eOk",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b273539bb112d7c970545dd971e3"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e02539bb112d7c970545dd971e3"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d00004851539bb112d7c970545dd971e3"
+        }
+      ],
+      "is_playable": true,
+      "name": "MAID OF HONOUR",
+      "release_date": "2026-05-15",
+      "release_date_precision": "day",
+      "total_tracks": 14,
+      "type": "album",
+      "uri": "spotify:album:71yBvOeRZ9os9LYFEy9eOk"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
+        },
+        "href": "https://api.spotify.com/v1/artists/3TVXtAsR1Inumwj472S9r4",
+        "id": "3TVXtAsR1Inumwj472S9r4",
+        "name": "Drake",
+        "type": "artist",
+        "uri": "spotify:artist:3TVXtAsR1Inumwj472S9r4"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/62DmErcU7dqZbJaDqwsqzR"
+        },
+        "href": "https://api.spotify.com/v1/artists/62DmErcU7dqZbJaDqwsqzR",
+        "id": "62DmErcU7dqZbJaDqwsqzR",
+        "name": "Popcaan",
+        "type": "artist",
+        "uri": "spotify:artist:62DmErcU7dqZbJaDqwsqzR"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 176393,
+    "explicit": true,
+    "external_ids": {
+      "isrc": "USUG12602463"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/6hFjD546JTuTsUS6GawtVF"
+    },
+    "href": "https://api.spotify.com/v1/tracks/6hFjD546JTuTsUS6GawtVF",
+    "id": "6hFjD546JTuTsUS6GawtVF",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Amazing Shape (feat. Popcaan)",
+    "track_number": 6,
+    "type": "track",
+    "uri": "spotify:track:6hFjD546JTuTsUS6GawtVF",
+    "artist_country": "Jamaica"
+  }
+]

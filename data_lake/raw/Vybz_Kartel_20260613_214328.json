@@ -1,0 +1,802 @@
+[
+  {
+    "album": {
+      "album_type": "single",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/2NUz5P42WqkxilbI8ocN76"
+          },
+          "href": "https://api.spotify.com/v1/artists/2NUz5P42WqkxilbI8ocN76",
+          "id": "2NUz5P42WqkxilbI8ocN76",
+          "name": "Vybz Kartel",
+          "type": "artist",
+          "uri": "spotify:artist:2NUz5P42WqkxilbI8ocN76"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/32P81AvwgodrDpuLE9DFJi"
+      },
+      "href": "https://api.spotify.com/v1/albums/32P81AvwgodrDpuLE9DFJi",
+      "id": "32P81AvwgodrDpuLE9DFJi",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b2731d9dee663bb6d87a705ab462"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e021d9dee663bb6d87a705ab462"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d000048511d9dee663bb6d87a705ab462"
+        }
+      ],
+      "is_playable": true,
+      "name": "Vybz Kartel - Summer Time - Single",
+      "release_date": "2011-07-26",
+      "release_date_precision": "day",
+      "total_tracks": 1,
+      "type": "album",
+      "uri": "spotify:album:32P81AvwgodrDpuLE9DFJi"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/2NUz5P42WqkxilbI8ocN76"
+        },
+        "href": "https://api.spotify.com/v1/artists/2NUz5P42WqkxilbI8ocN76",
+        "id": "2NUz5P42WqkxilbI8ocN76",
+        "name": "Vybz Kartel",
+        "type": "artist",
+        "uri": "spotify:artist:2NUz5P42WqkxilbI8ocN76"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 250759,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "USQY51113743"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/6YOu6YH3Vzgi5Dfj1N6Cnx"
+    },
+    "href": "https://api.spotify.com/v1/tracks/6YOu6YH3Vzgi5Dfj1N6Cnx",
+    "id": "6YOu6YH3Vzgi5Dfj1N6Cnx",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Summer Time",
+    "track_number": 1,
+    "type": "track",
+    "uri": "spotify:track:6YOu6YH3Vzgi5Dfj1N6Cnx",
+    "artist_country": "Jamaica"
+  },
+  {
+    "album": {
+      "album_type": "single",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/62DmErcU7dqZbJaDqwsqzR"
+          },
+          "href": "https://api.spotify.com/v1/artists/62DmErcU7dqZbJaDqwsqzR",
+          "id": "62DmErcU7dqZbJaDqwsqzR",
+          "name": "Popcaan",
+          "type": "artist",
+          "uri": "spotify:artist:62DmErcU7dqZbJaDqwsqzR"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/3dbDhLa65ItnO8LaTQuStP"
+      },
+      "href": "https://api.spotify.com/v1/albums/3dbDhLa65ItnO8LaTQuStP",
+      "id": "3dbDhLa65ItnO8LaTQuStP",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b2735f22f79c56887679a3c0b62a"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e025f22f79c56887679a3c0b62a"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d000048515f22f79c56887679a3c0b62a"
+        }
+      ],
+      "is_playable": true,
+      "name": "Baby Yuh Tight",
+      "release_date": "2019-07-03",
+      "release_date_precision": "day",
+      "total_tracks": 1,
+      "type": "album",
+      "uri": "spotify:album:3dbDhLa65ItnO8LaTQuStP"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/62DmErcU7dqZbJaDqwsqzR"
+        },
+        "href": "https://api.spotify.com/v1/artists/62DmErcU7dqZbJaDqwsqzR",
+        "id": "62DmErcU7dqZbJaDqwsqzR",
+        "name": "Popcaan",
+        "type": "artist",
+        "uri": "spotify:artist:62DmErcU7dqZbJaDqwsqzR"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 185000,
+    "explicit": true,
+    "external_ids": {
+      "isrc": "JMA271905120"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/0XIhbAsB8tFEWWW4vVXLUo"
+    },
+    "href": "https://api.spotify.com/v1/tracks/0XIhbAsB8tFEWWW4vVXLUo",
+    "id": "0XIhbAsB8tFEWWW4vVXLUo",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Baby Yuh Tight",
+    "track_number": 1,
+    "type": "track",
+    "uri": "spotify:track:0XIhbAsB8tFEWWW4vVXLUo",
+    "artist_country": "Jamaica"
+  },
+  {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/2NUz5P42WqkxilbI8ocN76"
+          },
+          "href": "https://api.spotify.com/v1/artists/2NUz5P42WqkxilbI8ocN76",
+          "id": "2NUz5P42WqkxilbI8ocN76",
+          "name": "Vybz Kartel",
+          "type": "artist",
+          "uri": "spotify:artist:2NUz5P42WqkxilbI8ocN76"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/2aekHyNMelpHfvD4p5zlOk"
+      },
+      "href": "https://api.spotify.com/v1/albums/2aekHyNMelpHfvD4p5zlOk",
+      "id": "2aekHyNMelpHfvD4p5zlOk",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b27359dc9c5411480f22db299f6a"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e0259dc9c5411480f22db299f6a"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d0000485159dc9c5411480f22db299f6a"
+        }
+      ],
+      "is_playable": true,
+      "name": "King Of The Dancehall",
+      "release_date": "2016-06-10",
+      "release_date_precision": "day",
+      "total_tracks": 22,
+      "type": "album",
+      "uri": "spotify:album:2aekHyNMelpHfvD4p5zlOk"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/2NUz5P42WqkxilbI8ocN76"
+        },
+        "href": "https://api.spotify.com/v1/artists/2NUz5P42WqkxilbI8ocN76",
+        "id": "2NUz5P42WqkxilbI8ocN76",
+        "name": "Vybz Kartel",
+        "type": "artist",
+        "uri": "spotify:artist:2NUz5P42WqkxilbI8ocN76"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 204500,
+    "explicit": true,
+    "external_ids": {
+      "isrc": "JMA271600737"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/0btB1fHGwvipD4IUmyh1vL"
+    },
+    "href": "https://api.spotify.com/v1/tracks/0btB1fHGwvipD4IUmyh1vL",
+    "id": "0btB1fHGwvipD4IUmyh1vL",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Fever",
+    "track_number": 7,
+    "type": "track",
+    "uri": "spotify:track:0btB1fHGwvipD4IUmyh1vL",
+    "artist_country": "Jamaica"
+  },
+  {
+    "album": {
+      "album_type": "single",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/2NUz5P42WqkxilbI8ocN76"
+          },
+          "href": "https://api.spotify.com/v1/artists/2NUz5P42WqkxilbI8ocN76",
+          "id": "2NUz5P42WqkxilbI8ocN76",
+          "name": "Vybz Kartel",
+          "type": "artist",
+          "uri": "spotify:artist:2NUz5P42WqkxilbI8ocN76"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/2IOnhGLRFuy8Vv72u692Wr"
+      },
+      "href": "https://api.spotify.com/v1/albums/2IOnhGLRFuy8Vv72u692Wr",
+      "id": "2IOnhGLRFuy8Vv72u692Wr",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b273dd46893b336c506d3f085988"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e02dd46893b336c506d3f085988"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d00004851dd46893b336c506d3f085988"
+        }
+      ],
+      "is_playable": true,
+      "name": "Love so 2015",
+      "release_date": "2014-09-27",
+      "release_date_precision": "day",
+      "total_tracks": 2,
+      "type": "album",
+      "uri": "spotify:album:2IOnhGLRFuy8Vv72u692Wr"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/2NUz5P42WqkxilbI8ocN76"
+        },
+        "href": "https://api.spotify.com/v1/artists/2NUz5P42WqkxilbI8ocN76",
+        "id": "2NUz5P42WqkxilbI8ocN76",
+        "name": "Vybz Kartel",
+        "type": "artist",
+        "uri": "spotify:artist:2NUz5P42WqkxilbI8ocN76"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 200228,
+    "explicit": true,
+    "external_ids": {
+      "isrc": "USA2P1455636"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/121FAee4DvOlfM0D4SoXxi"
+    },
+    "href": "https://api.spotify.com/v1/tracks/121FAee4DvOlfM0D4SoXxi",
+    "id": "121FAee4DvOlfM0D4SoXxi",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Love so 2015",
+    "track_number": 1,
+    "type": "track",
+    "uri": "spotify:track:121FAee4DvOlfM0D4SoXxi",
+    "artist_country": "Jamaica"
+  },
+  {
+    "album": {
+      "album_type": "single",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/2NUz5P42WqkxilbI8ocN76"
+          },
+          "href": "https://api.spotify.com/v1/artists/2NUz5P42WqkxilbI8ocN76",
+          "id": "2NUz5P42WqkxilbI8ocN76",
+          "name": "Vybz Kartel",
+          "type": "artist",
+          "uri": "spotify:artist:2NUz5P42WqkxilbI8ocN76"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/01KuPHYxfwdZU6mzSkPFMO"
+      },
+      "href": "https://api.spotify.com/v1/albums/01KuPHYxfwdZU6mzSkPFMO",
+      "id": "01KuPHYxfwdZU6mzSkPFMO",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b273ead97a686830fe6cee18c828"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e02ead97a686830fe6cee18c828"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d00004851ead97a686830fe6cee18c828"
+        }
+      ],
+      "is_playable": true,
+      "name": "Beg You (Remastered)",
+      "release_date": "2023-11-20",
+      "release_date_precision": "day",
+      "total_tracks": 2,
+      "type": "album",
+      "uri": "spotify:album:01KuPHYxfwdZU6mzSkPFMO"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/2NUz5P42WqkxilbI8ocN76"
+        },
+        "href": "https://api.spotify.com/v1/artists/2NUz5P42WqkxilbI8ocN76",
+        "id": "2NUz5P42WqkxilbI8ocN76",
+        "name": "Vybz Kartel",
+        "type": "artist",
+        "uri": "spotify:artist:2NUz5P42WqkxilbI8ocN76"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 186840,
+    "explicit": true,
+    "external_ids": {
+      "isrc": "QZPYN2385132"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/0Ve9Q5jR5k9KobvNkO8pHP"
+    },
+    "href": "https://api.spotify.com/v1/tracks/0Ve9Q5jR5k9KobvNkO8pHP",
+    "id": "0Ve9Q5jR5k9KobvNkO8pHP",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Beg You - A Fuck -Remastered",
+    "track_number": 2,
+    "type": "track",
+    "uri": "spotify:track:0Ve9Q5jR5k9KobvNkO8pHP",
+    "artist_country": "Jamaica"
+  },
+  {
+    "album": {
+      "album_type": "single",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/2NUz5P42WqkxilbI8ocN76"
+          },
+          "href": "https://api.spotify.com/v1/artists/2NUz5P42WqkxilbI8ocN76",
+          "id": "2NUz5P42WqkxilbI8ocN76",
+          "name": "Vybz Kartel",
+          "type": "artist",
+          "uri": "spotify:artist:2NUz5P42WqkxilbI8ocN76"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/5u3FZAvHGUfQg0lJ5matpt"
+      },
+      "href": "https://api.spotify.com/v1/albums/5u3FZAvHGUfQg0lJ5matpt",
+      "id": "5u3FZAvHGUfQg0lJ5matpt",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b27357e0839b53094e38b0ff15b9"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e0257e0839b53094e38b0ff15b9"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d0000485157e0839b53094e38b0ff15b9"
+        }
+      ],
+      "is_playable": true,
+      "name": "Real Bad Gal",
+      "release_date": "2018-02-16",
+      "release_date_precision": "day",
+      "total_tracks": 1,
+      "type": "album",
+      "uri": "spotify:album:5u3FZAvHGUfQg0lJ5matpt"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/2NUz5P42WqkxilbI8ocN76"
+        },
+        "href": "https://api.spotify.com/v1/artists/2NUz5P42WqkxilbI8ocN76",
+        "id": "2NUz5P42WqkxilbI8ocN76",
+        "name": "Vybz Kartel",
+        "type": "artist",
+        "uri": "spotify:artist:2NUz5P42WqkxilbI8ocN76"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 183605,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "US6KA1800372"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/08rdOBZpS9Ws2LTvqCOcul"
+    },
+    "href": "https://api.spotify.com/v1/tracks/08rdOBZpS9Ws2LTvqCOcul",
+    "id": "08rdOBZpS9Ws2LTvqCOcul",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Real Bad Gal",
+    "track_number": 1,
+    "type": "track",
+    "uri": "spotify:track:08rdOBZpS9Ws2LTvqCOcul",
+    "artist_country": "Jamaica"
+  },
+  {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/2NUz5P42WqkxilbI8ocN76"
+          },
+          "href": "https://api.spotify.com/v1/artists/2NUz5P42WqkxilbI8ocN76",
+          "id": "2NUz5P42WqkxilbI8ocN76",
+          "name": "Vybz Kartel",
+          "type": "artist",
+          "uri": "spotify:artist:2NUz5P42WqkxilbI8ocN76"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/0ke6EJ7oWUTpfQFbXIndvU"
+      },
+      "href": "https://api.spotify.com/v1/albums/0ke6EJ7oWUTpfQFbXIndvU",
+      "id": "0ke6EJ7oWUTpfQFbXIndvU",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b2734e7b79d695d60e49c91fbe7f"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e024e7b79d695d60e49c91fbe7f"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d000048514e7b79d695d60e49c91fbe7f"
+        }
+      ],
+      "is_playable": true,
+      "name": "God and Time",
+      "release_date": "2026-06-05",
+      "release_date_precision": "day",
+      "total_tracks": 14,
+      "type": "album",
+      "uri": "spotify:album:0ke6EJ7oWUTpfQFbXIndvU"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/2NUz5P42WqkxilbI8ocN76"
+        },
+        "href": "https://api.spotify.com/v1/artists/2NUz5P42WqkxilbI8ocN76",
+        "id": "2NUz5P42WqkxilbI8ocN76",
+        "name": "Vybz Kartel",
+        "type": "artist",
+        "uri": "spotify:artist:2NUz5P42WqkxilbI8ocN76"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 132124,
+    "explicit": true,
+    "external_ids": {
+      "isrc": "QZPYN2620661"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/5UXAMN3nTEVxR5DZ8m6OhS"
+    },
+    "href": "https://api.spotify.com/v1/tracks/5UXAMN3nTEVxR5DZ8m6OhS",
+    "id": "5UXAMN3nTEVxR5DZ8m6OhS",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Round and Round",
+    "track_number": 9,
+    "type": "track",
+    "uri": "spotify:track:5UXAMN3nTEVxR5DZ8m6OhS",
+    "artist_country": "Jamaica"
+  },
+  {
+    "album": {
+      "album_type": "single",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/2NUz5P42WqkxilbI8ocN76"
+          },
+          "href": "https://api.spotify.com/v1/artists/2NUz5P42WqkxilbI8ocN76",
+          "id": "2NUz5P42WqkxilbI8ocN76",
+          "name": "Vybz Kartel",
+          "type": "artist",
+          "uri": "spotify:artist:2NUz5P42WqkxilbI8ocN76"
+        },
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/3xE5Mbgql6pnTTaTifw8UX"
+          },
+          "href": "https://api.spotify.com/v1/artists/3xE5Mbgql6pnTTaTifw8UX",
+          "id": "3xE5Mbgql6pnTTaTifw8UX",
+          "name": "Notnice",
+          "type": "artist",
+          "uri": "spotify:artist:3xE5Mbgql6pnTTaTifw8UX"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/1T8WjqpvrKIJUG6TO1zjqu"
+      },
+      "href": "https://api.spotify.com/v1/albums/1T8WjqpvrKIJUG6TO1zjqu",
+      "id": "1T8WjqpvrKIJUG6TO1zjqu",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b27304ef7ce6aec9b998de7a7fab"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e0204ef7ce6aec9b998de7a7fab"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d0000485104ef7ce6aec9b998de7a7fab"
+        }
+      ],
+      "is_playable": true,
+      "name": "It Bend Like Banana",
+      "release_date": "2011-10-26",
+      "release_date_precision": "day",
+      "total_tracks": 1,
+      "type": "album",
+      "uri": "spotify:album:1T8WjqpvrKIJUG6TO1zjqu"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/2NUz5P42WqkxilbI8ocN76"
+        },
+        "href": "https://api.spotify.com/v1/artists/2NUz5P42WqkxilbI8ocN76",
+        "id": "2NUz5P42WqkxilbI8ocN76",
+        "name": "Vybz Kartel",
+        "type": "artist",
+        "uri": "spotify:artist:2NUz5P42WqkxilbI8ocN76"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/3xE5Mbgql6pnTTaTifw8UX"
+        },
+        "href": "https://api.spotify.com/v1/artists/3xE5Mbgql6pnTTaTifw8UX",
+        "id": "3xE5Mbgql6pnTTaTifw8UX",
+        "name": "Notnice",
+        "type": "artist",
+        "uri": "spotify:artist:3xE5Mbgql6pnTTaTifw8UX"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 174994,
+    "explicit": true,
+    "external_ids": {
+      "isrc": "QM6MZ1444014"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/4L7x3yl710OFAJCUpoRVUy"
+    },
+    "href": "https://api.spotify.com/v1/tracks/4L7x3yl710OFAJCUpoRVUy",
+    "id": "4L7x3yl710OFAJCUpoRVUy",
+    "is_local": false,
+    "is_playable": true,
+    "name": "It Bend Like Banana",
+    "track_number": 1,
+    "type": "track",
+    "uri": "spotify:track:4L7x3yl710OFAJCUpoRVUy",
+    "artist_country": "Jamaica"
+  },
+  {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/7mPRzTE0BI6QMFmWhevSog"
+          },
+          "href": "https://api.spotify.com/v1/artists/7mPRzTE0BI6QMFmWhevSog",
+          "id": "7mPRzTE0BI6QMFmWhevSog",
+          "name": "Gaza Slim",
+          "type": "artist",
+          "uri": "spotify:artist:7mPRzTE0BI6QMFmWhevSog"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/3qSkwHeSBwlTttflXNZS2q"
+      },
+      "href": "https://api.spotify.com/v1/albums/3qSkwHeSBwlTttflXNZS2q",
+      "id": "3qSkwHeSBwlTttflXNZS2q",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b27340e6de8f5a139d3bd44cdad1"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e0240e6de8f5a139d3bd44cdad1"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d0000485140e6de8f5a139d3bd44cdad1"
+        }
+      ],
+      "is_playable": true,
+      "name": "Adidjaheim Records Presents Introducing Vanessa Bling As Gaza Slim (feat. Vybz Kartel)",
+      "release_date": "2011-04-25",
+      "release_date_precision": "day",
+      "total_tracks": 9,
+      "type": "album",
+      "uri": "spotify:album:3qSkwHeSBwlTttflXNZS2q"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/7mPRzTE0BI6QMFmWhevSog"
+        },
+        "href": "https://api.spotify.com/v1/artists/7mPRzTE0BI6QMFmWhevSog",
+        "id": "7mPRzTE0BI6QMFmWhevSog",
+        "name": "Gaza Slim",
+        "type": "artist",
+        "uri": "spotify:artist:7mPRzTE0BI6QMFmWhevSog"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/2NUz5P42WqkxilbI8ocN76"
+        },
+        "href": "https://api.spotify.com/v1/artists/2NUz5P42WqkxilbI8ocN76",
+        "id": "2NUz5P42WqkxilbI8ocN76",
+        "name": "Vybz Kartel",
+        "type": "artist",
+        "uri": "spotify:artist:2NUz5P42WqkxilbI8ocN76"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 176587,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "JMD751100002"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/0JHEnd78AYUatG7BYcP6IZ"
+    },
+    "href": "https://api.spotify.com/v1/tracks/0JHEnd78AYUatG7BYcP6IZ",
+    "id": "0JHEnd78AYUatG7BYcP6IZ",
+    "is_local": false,
+    "is_playable": true,
+    "name": "One Man - Raw",
+    "track_number": 1,
+    "type": "track",
+    "uri": "spotify:track:0JHEnd78AYUatG7BYcP6IZ",
+    "artist_country": "Jamaica"
+  },
+  {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/7bXgB6jMjp9ATFy66eO08Z"
+          },
+          "href": "https://api.spotify.com/v1/artists/7bXgB6jMjp9ATFy66eO08Z",
+          "id": "7bXgB6jMjp9ATFy66eO08Z",
+          "name": "Chris Brown",
+          "type": "artist",
+          "uri": "spotify:artist:7bXgB6jMjp9ATFy66eO08Z"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/7GToxH8az0ztPfYCeOAqij"
+      },
+      "href": "https://api.spotify.com/v1/albums/7GToxH8az0ztPfYCeOAqij",
+      "id": "7GToxH8az0ztPfYCeOAqij",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b2734b28d4d23dc56dc3ceda4b5d"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e024b28d4d23dc56dc3ceda4b5d"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d000048514b28d4d23dc56dc3ceda4b5d"
+        }
+      ],
+      "is_playable": true,
+      "name": "BROWN",
+      "release_date": "2026-05-08",
+      "release_date_precision": "day",
+      "total_tracks": 27,
+      "type": "album",
+      "uri": "spotify:album:7GToxH8az0ztPfYCeOAqij"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/7bXgB6jMjp9ATFy66eO08Z"
+        },
+        "href": "https://api.spotify.com/v1/artists/7bXgB6jMjp9ATFy66eO08Z",
+        "id": "7bXgB6jMjp9ATFy66eO08Z",
+        "name": "Chris Brown",
+        "type": "artist",
+        "uri": "spotify:artist:7bXgB6jMjp9ATFy66eO08Z"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/2NUz5P42WqkxilbI8ocN76"
+        },
+        "href": "https://api.spotify.com/v1/artists/2NUz5P42WqkxilbI8ocN76",
+        "id": "2NUz5P42WqkxilbI8ocN76",
+        "name": "Vybz Kartel",
+        "type": "artist",
+        "uri": "spotify:artist:2NUz5P42WqkxilbI8ocN76"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 277693,
+    "explicit": true,
+    "external_ids": {
+      "isrc": "USRC12600747"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/36mxQSO07EQkGEshyiWPsL"
+    },
+    "href": "https://api.spotify.com/v1/tracks/36mxQSO07EQkGEshyiWPsL",
+    "id": "36mxQSO07EQkGEshyiWPsL",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Fuck and Party (feat. Vybz Kartel)",
+    "track_number": 9,
+    "type": "track",
+    "uri": "spotify:track:36mxQSO07EQkGEshyiWPsL",
+    "artist_country": "Jamaica"
+  }
+]

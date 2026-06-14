@@ -1,0 +1,767 @@
+[
+  {
+    "track_id": "5WTj1jVzufTuSzFMyjy60M",
+    "genre": "Afrobeats",
+    "energy": 0.781,
+    "danceability": 0.894,
+    "tempo": 103.8,
+    "valence": 0.876,
+    "acousticness": 0.105
+  },
+  {
+    "track_id": "6jdTkoEaer7XNGSblczoSu",
+    "genre": "Afrobeats",
+    "energy": 0.876,
+    "danceability": 0.701,
+    "tempo": 112.9,
+    "valence": 0.827,
+    "acousticness": 0.109
+  },
+  {
+    "track_id": "4A7sSA10D35HQUNrSOl5Zo",
+    "genre": "Afrobeats",
+    "energy": 0.844,
+    "danceability": 0.792,
+    "tempo": 96.1,
+    "valence": 0.863,
+    "acousticness": 0.172
+  },
+  {
+    "track_id": "4Gasn91fsCefnN8zM5GjA8",
+    "genre": "Afrobeats",
+    "energy": 0.782,
+    "danceability": 0.757,
+    "tempo": 98.8,
+    "valence": 0.653,
+    "acousticness": 0.263
+  },
+  {
+    "track_id": "5s33nLb8BCeeKep2rfG7To",
+    "genre": "Afrobeats",
+    "energy": 0.717,
+    "danceability": 0.752,
+    "tempo": 101.7,
+    "valence": 0.88,
+    "acousticness": 0.166
+  },
+  {
+    "track_id": "7rpWDu9GPlLxbLorYKVys7",
+    "genre": "Afrobeats",
+    "energy": 0.819,
+    "danceability": 0.834,
+    "tempo": 99.9,
+    "valence": 0.75,
+    "acousticness": 0.163
+  },
+  {
+    "track_id": "5YbPxJwPfrj7uswNwoF1pJ",
+    "genre": "Afrobeats",
+    "energy": 0.861,
+    "danceability": 0.872,
+    "tempo": 90.9,
+    "valence": 0.574,
+    "acousticness": 0.146
+  },
+  {
+    "track_id": "0kosUz0jePvjiz4ctmR6wL",
+    "genre": "Afrobeats",
+    "energy": 0.898,
+    "danceability": 0.856,
+    "tempo": 99.5,
+    "valence": 0.701,
+    "acousticness": 0.246
+  },
+  {
+    "track_id": "1PoJXULCvl03b1fiZmMxmd",
+    "genre": "Afrobeats",
+    "energy": 0.754,
+    "danceability": 0.737,
+    "tempo": 98.6,
+    "valence": 0.527,
+    "acousticness": 0.168
+  },
+  {
+    "track_id": "4RoKNqyZ9622tcAeNPNv5k",
+    "genre": "Afrobeats",
+    "energy": 0.703,
+    "danceability": 0.772,
+    "tempo": 104.1,
+    "valence": 0.66,
+    "acousticness": 0.209
+  },
+  {
+    "track_id": "3FskQrDXcY24ur2fCvz35O",
+    "genre": "Afrobeats",
+    "energy": 0.758,
+    "danceability": 0.773,
+    "tempo": 92.2,
+    "valence": 0.745,
+    "acousticness": 0.213
+  },
+  {
+    "track_id": "5hVjoL3sHepZROri63wBxP",
+    "genre": "Afrobeats",
+    "energy": 0.729,
+    "danceability": 0.769,
+    "tempo": 90.7,
+    "valence": 0.622,
+    "acousticness": 0.263
+  },
+  {
+    "track_id": "6KFWubocLBhrLs31RpEdR9",
+    "genre": "Afrobeats",
+    "energy": 0.705,
+    "danceability": 0.86,
+    "tempo": 102.9,
+    "valence": 0.519,
+    "acousticness": 0.246
+  },
+  {
+    "track_id": "0WsC4ETIXyiHDMXRaPMvKe",
+    "genre": "Afrobeats",
+    "energy": 0.779,
+    "danceability": 0.815,
+    "tempo": 101.8,
+    "valence": 0.797,
+    "acousticness": 0.227
+  },
+  {
+    "track_id": "6jG3OmapjEN38Q1UCA6CJI",
+    "genre": "Afrobeats",
+    "energy": 0.802,
+    "danceability": 0.739,
+    "tempo": 93.6,
+    "valence": 0.786,
+    "acousticness": 0.27
+  },
+  {
+    "track_id": "1UtV70tciiIMGk2b4l8TXv",
+    "genre": "Ethiopian",
+    "energy": 0.453,
+    "danceability": 0.643,
+    "tempo": 82.8,
+    "valence": 0.503,
+    "acousticness": 0.643
+  },
+  {
+    "track_id": "1NB4UkzI7nwqjnEtKwoMey",
+    "genre": "Ethiopian",
+    "energy": 0.462,
+    "danceability": 0.576,
+    "tempo": 89.2,
+    "valence": 0.629,
+    "acousticness": 0.45
+  },
+  {
+    "track_id": "6QGdSpLFgV2XSFETaDXf0Z",
+    "genre": "Ethiopian",
+    "energy": 0.481,
+    "danceability": 0.509,
+    "tempo": 70.6,
+    "valence": 0.461,
+    "acousticness": 0.48
+  },
+  {
+    "track_id": "24HI7QnQdANExXzERYFG5X",
+    "genre": "Ethiopian",
+    "energy": 0.568,
+    "danceability": 0.639,
+    "tempo": 88.2,
+    "valence": 0.473,
+    "acousticness": 0.644
+  },
+  {
+    "track_id": "3OgblJIfPnkkJnMZgg2jIi",
+    "genre": "Ethiopian",
+    "energy": 0.511,
+    "danceability": 0.531,
+    "tempo": 83.1,
+    "valence": 0.639,
+    "acousticness": 0.402
+  },
+  {
+    "track_id": "2CI3zBceQ96XUiJOW6z68t",
+    "genre": "Ethiopian",
+    "energy": 0.482,
+    "danceability": 0.606,
+    "tempo": 94.4,
+    "valence": 0.611,
+    "acousticness": 0.673
+  },
+  {
+    "track_id": "6W9Io07rE9BOrDZQAWWjCq",
+    "genre": "Ethiopian",
+    "energy": 0.443,
+    "danceability": 0.594,
+    "tempo": 87.8,
+    "valence": 0.512,
+    "acousticness": 0.47
+  },
+  {
+    "track_id": "1Fb3ueLohCnOzUQE24gJGv",
+    "genre": "Ethiopian",
+    "energy": 0.59,
+    "danceability": 0.599,
+    "tempo": 72.2,
+    "valence": 0.48,
+    "acousticness": 0.592
+  },
+  {
+    "track_id": "5sji1Zt2WRYLJXARQkqGWY",
+    "genre": "Ethiopian",
+    "energy": 0.433,
+    "danceability": 0.543,
+    "tempo": 71.1,
+    "valence": 0.473,
+    "acousticness": 0.682
+  },
+  {
+    "track_id": "4YJOW9ikgOFaLB2TN7hHwN",
+    "genre": "Ethiopian",
+    "energy": 0.472,
+    "danceability": 0.641,
+    "tempo": 72.8,
+    "valence": 0.451,
+    "acousticness": 0.507
+  },
+  {
+    "track_id": "5FG7Tl93LdH117jEKYl3Cm",
+    "genre": "Afrobeats",
+    "energy": 0.716,
+    "danceability": 0.879,
+    "tempo": 97.1,
+    "valence": 0.64,
+    "acousticness": 0.214
+  },
+  {
+    "track_id": "3Yt1ovsh3v3VEzRuhI1TL5",
+    "genre": "Afrobeats",
+    "energy": 0.67,
+    "danceability": 0.898,
+    "tempo": 100.5,
+    "valence": 0.783,
+    "acousticness": 0.261
+  },
+  {
+    "track_id": "1zi7xx7UVEFkmKfv06H8x0",
+    "genre": "Afrobeats",
+    "energy": 0.678,
+    "danceability": 0.774,
+    "tempo": 103.8,
+    "valence": 0.716,
+    "acousticness": 0.277
+  },
+  {
+    "track_id": "2njWzPDRRhsXOUhiA42e62",
+    "genre": "Afrobeats",
+    "energy": 0.625,
+    "danceability": 0.862,
+    "tempo": 104.2,
+    "valence": 0.812,
+    "acousticness": 0.247
+  },
+  {
+    "track_id": "1AtBzcUzKLh4BGwXhFA9K6",
+    "genre": "Afrobeats",
+    "energy": 0.626,
+    "danceability": 0.834,
+    "tempo": 100.2,
+    "valence": 0.618,
+    "acousticness": 0.233
+  },
+  {
+    "track_id": "2zYs4BonN2ydkbrRk333SN",
+    "genre": "Afrobeats",
+    "energy": 0.616,
+    "danceability": 0.86,
+    "tempo": 104.5,
+    "valence": 0.637,
+    "acousticness": 0.291
+  },
+  {
+    "track_id": "5mN3xSyvCmFy1jkdA98IfS",
+    "genre": "Afrobeats",
+    "energy": 0.788,
+    "danceability": 0.724,
+    "tempo": 105.2,
+    "valence": 0.773,
+    "acousticness": 0.101
+  },
+  {
+    "track_id": "1k51Q6GFWBbsaWlBB2gnzo",
+    "genre": "Afrobeats",
+    "energy": 0.611,
+    "danceability": 0.704,
+    "tempo": 104.4,
+    "valence": 0.754,
+    "acousticness": 0.249
+  },
+  {
+    "track_id": "11RIJRbBfyLlJut96itSFd",
+    "genre": "Afrobeats",
+    "energy": 0.783,
+    "danceability": 0.739,
+    "tempo": 94.6,
+    "valence": 0.857,
+    "acousticness": 0.131
+  },
+  {
+    "track_id": "5ITV0zqzjOYfFWpW0xBmRa",
+    "genre": "Afrobeats",
+    "energy": 0.715,
+    "danceability": 0.717,
+    "tempo": 101.6,
+    "valence": 0.838,
+    "acousticness": 0.106
+  },
+  {
+    "track_id": "0XIhbAsB8tFEWWW4vVXLUo",
+    "genre": "Dancehall",
+    "energy": 0.877,
+    "danceability": 0.859,
+    "tempo": 95.1,
+    "valence": 0.584,
+    "acousticness": 0.182
+  },
+  {
+    "track_id": "1eNOnwpluYFogJuD0eDp4U",
+    "genre": "Dancehall",
+    "energy": 0.723,
+    "danceability": 0.754,
+    "tempo": 99.2,
+    "valence": 0.571,
+    "acousticness": 0.168
+  },
+  {
+    "track_id": "5Ea6VaQFplATEu2biAQdlB",
+    "genre": "Dancehall",
+    "energy": 0.828,
+    "danceability": 0.816,
+    "tempo": 83.4,
+    "valence": 0.756,
+    "acousticness": 0.281
+  },
+  {
+    "track_id": "3UgknEx2cYBIlHkLKFaf5O",
+    "genre": "Dancehall",
+    "energy": 0.826,
+    "danceability": 0.776,
+    "tempo": 95.2,
+    "valence": 0.753,
+    "acousticness": 0.142
+  },
+  {
+    "track_id": "0JTTZi8rHibc9NVBkrXzRR",
+    "genre": "Dancehall",
+    "energy": 0.725,
+    "danceability": 0.737,
+    "tempo": 91.2,
+    "valence": 0.784,
+    "acousticness": 0.177
+  },
+  {
+    "track_id": "1YRzgVYXnobOo68q4F6DEE",
+    "genre": "Dancehall",
+    "energy": 0.751,
+    "danceability": 0.855,
+    "tempo": 86.2,
+    "valence": 0.596,
+    "acousticness": 0.229
+  },
+  {
+    "track_id": "5tdl56mOgdZeY6RNF5jLwT",
+    "genre": "Dancehall",
+    "energy": 0.708,
+    "danceability": 0.864,
+    "tempo": 92.3,
+    "valence": 0.67,
+    "acousticness": 0.191
+  },
+  {
+    "track_id": "0mfpp9F6KZUKjPzSQKlCjP",
+    "genre": "Dancehall",
+    "energy": 0.891,
+    "danceability": 0.778,
+    "tempo": 99.9,
+    "valence": 0.705,
+    "acousticness": 0.292
+  },
+  {
+    "track_id": "27g5G3TW90FSm3YxclYpAs",
+    "genre": "Dancehall",
+    "energy": 0.877,
+    "danceability": 0.766,
+    "tempo": 92.2,
+    "valence": 0.543,
+    "acousticness": 0.294
+  },
+  {
+    "track_id": "6hFjD546JTuTsUS6GawtVF",
+    "genre": "Dancehall",
+    "energy": 0.833,
+    "danceability": 0.864,
+    "tempo": 85.6,
+    "valence": 0.545,
+    "acousticness": 0.163
+  },
+  {
+    "track_id": "6YOu6YH3Vzgi5Dfj1N6Cnx",
+    "genre": "Dancehall",
+    "energy": 0.844,
+    "danceability": 0.865,
+    "tempo": 89.4,
+    "valence": 0.47,
+    "acousticness": 0.14
+  },
+  {
+    "track_id": "0XIhbAsB8tFEWWW4vVXLUo",
+    "genre": "Dancehall",
+    "energy": 0.826,
+    "danceability": 0.783,
+    "tempo": 90.7,
+    "valence": 0.687,
+    "acousticness": 0.184
+  },
+  {
+    "track_id": "0btB1fHGwvipD4IUmyh1vL",
+    "genre": "Dancehall",
+    "energy": 0.763,
+    "danceability": 0.813,
+    "tempo": 86.8,
+    "valence": 0.48,
+    "acousticness": 0.167
+  },
+  {
+    "track_id": "121FAee4DvOlfM0D4SoXxi",
+    "genre": "Dancehall",
+    "energy": 0.733,
+    "danceability": 0.846,
+    "tempo": 80.0,
+    "valence": 0.509,
+    "acousticness": 0.14
+  },
+  {
+    "track_id": "0Ve9Q5jR5k9KobvNkO8pHP",
+    "genre": "Dancehall",
+    "energy": 0.877,
+    "danceability": 0.839,
+    "tempo": 83.7,
+    "valence": 0.591,
+    "acousticness": 0.181
+  },
+  {
+    "track_id": "08rdOBZpS9Ws2LTvqCOcul",
+    "genre": "Dancehall",
+    "energy": 0.702,
+    "danceability": 0.877,
+    "tempo": 89.2,
+    "valence": 0.433,
+    "acousticness": 0.146
+  },
+  {
+    "track_id": "5UXAMN3nTEVxR5DZ8m6OhS",
+    "genre": "Dancehall",
+    "energy": 0.896,
+    "danceability": 0.888,
+    "tempo": 85.5,
+    "valence": 0.423,
+    "acousticness": 0.19
+  },
+  {
+    "track_id": "4L7x3yl710OFAJCUpoRVUy",
+    "genre": "Dancehall",
+    "energy": 0.702,
+    "danceability": 0.855,
+    "tempo": 95.1,
+    "valence": 0.695,
+    "acousticness": 0.106
+  },
+  {
+    "track_id": "0JHEnd78AYUatG7BYcP6IZ",
+    "genre": "Dancehall",
+    "energy": 0.734,
+    "danceability": 0.756,
+    "tempo": 86.1,
+    "valence": 0.698,
+    "acousticness": 0.179
+  },
+  {
+    "track_id": "36mxQSO07EQkGEshyiWPsL",
+    "genre": "Dancehall",
+    "energy": 0.714,
+    "danceability": 0.878,
+    "tempo": 98.5,
+    "valence": 0.617,
+    "acousticness": 0.118
+  },
+  {
+    "track_id": "5TFD2bmFKGhoCRbX61nXY5",
+    "genre": "Reggaeton",
+    "energy": 0.754,
+    "danceability": 0.837,
+    "tempo": 90.2,
+    "valence": 0.693,
+    "acousticness": 0.269
+  },
+  {
+    "track_id": "1IHWl5LamUGEuP4ozKQSXZ",
+    "genre": "Reggaeton",
+    "energy": 0.888,
+    "danceability": 0.826,
+    "tempo": 104.1,
+    "valence": 0.57,
+    "acousticness": 0.165
+  },
+  {
+    "track_id": "3sK8wGT43QFpWrvNQsrQya",
+    "genre": "Reggaeton",
+    "energy": 0.866,
+    "danceability": 0.894,
+    "tempo": 101.3,
+    "valence": 0.483,
+    "acousticness": 0.235
+  },
+  {
+    "track_id": "2lTm559tuIvatlT1u0JYG2",
+    "genre": "Reggaeton",
+    "energy": 0.666,
+    "danceability": 0.729,
+    "tempo": 90.3,
+    "valence": 0.764,
+    "acousticness": 0.174
+  },
+  {
+    "track_id": "6VNXmo59yDYgcwLS17UNAW",
+    "genre": "Reggaeton",
+    "energy": 0.876,
+    "danceability": 0.802,
+    "tempo": 102.5,
+    "valence": 0.55,
+    "acousticness": 0.152
+  },
+  {
+    "track_id": "3G7agPwWfcORnWCAGMDOpm",
+    "genre": "Reggaeton",
+    "energy": 0.871,
+    "danceability": 0.871,
+    "tempo": 96.0,
+    "valence": 0.791,
+    "acousticness": 0.236
+  },
+  {
+    "track_id": "4MjDJD8cW7iVeWInc2Bdyj",
+    "genre": "Reggaeton",
+    "energy": 0.854,
+    "danceability": 0.757,
+    "tempo": 102.7,
+    "valence": 0.556,
+    "acousticness": 0.206
+  },
+  {
+    "track_id": "4xHUmLvjopsg2byxAEZRnC",
+    "genre": "Reggaeton",
+    "energy": 0.73,
+    "danceability": 0.826,
+    "tempo": 113.1,
+    "valence": 0.737,
+    "acousticness": 0.249
+  },
+  {
+    "track_id": "3CdPL5qF03DtSPZMhECaqu",
+    "genre": "Reggaeton",
+    "energy": 0.825,
+    "danceability": 0.802,
+    "tempo": 109.4,
+    "valence": 0.766,
+    "acousticness": 0.13
+  },
+  {
+    "track_id": "64bfvxCPzxyljgC4aPi4vu",
+    "genre": "Reggaeton",
+    "energy": 0.786,
+    "danceability": 0.86,
+    "tempo": 103.5,
+    "valence": 0.553,
+    "acousticness": 0.156
+  },
+  {
+    "track_id": "4clHALgqGRnEkyTyxO9xJ4",
+    "genre": "Israeli Pop",
+    "energy": 0.613,
+    "danceability": 0.617,
+    "tempo": 89.1,
+    "valence": 0.588,
+    "acousticness": 0.394
+  },
+  {
+    "track_id": "3G2q9qN7kbhXSnKOoqRcGu",
+    "genre": "Israeli Pop",
+    "energy": 0.542,
+    "danceability": 0.563,
+    "tempo": 97.2,
+    "valence": 0.426,
+    "acousticness": 0.377
+  },
+  {
+    "track_id": "4ixShVqtdNhKEo05ErTNjE",
+    "genre": "Israeli Pop",
+    "energy": 0.598,
+    "danceability": 0.555,
+    "tempo": 94.0,
+    "valence": 0.599,
+    "acousticness": 0.289
+  },
+  {
+    "track_id": "4dOs0vAkpkBpc2lYg7BD3A",
+    "genre": "Israeli Pop",
+    "energy": 0.594,
+    "danceability": 0.679,
+    "tempo": 90.5,
+    "valence": 0.435,
+    "acousticness": 0.279
+  },
+  {
+    "track_id": "4jZOVA1WGosXHGoVa8lIOF",
+    "genre": "Israeli Pop",
+    "energy": 0.689,
+    "danceability": 0.628,
+    "tempo": 103.6,
+    "valence": 0.427,
+    "acousticness": 0.39
+  },
+  {
+    "track_id": "3RlWBKbkxjbZsdCsZKLmqT",
+    "genre": "Israeli Pop",
+    "energy": 0.561,
+    "danceability": 0.649,
+    "tempo": 93.4,
+    "valence": 0.594,
+    "acousticness": 0.343
+  },
+  {
+    "track_id": "0xXwrBUa859RL3ZFjXWLa1",
+    "genre": "Israeli Pop",
+    "energy": 0.656,
+    "danceability": 0.6,
+    "tempo": 89.2,
+    "valence": 0.672,
+    "acousticness": 0.255
+  },
+  {
+    "track_id": "46lvhoXxtTizBCArV4Crh9",
+    "genre": "Israeli Pop",
+    "energy": 0.539,
+    "danceability": 0.58,
+    "tempo": 106.6,
+    "valence": 0.584,
+    "acousticness": 0.348
+  },
+  {
+    "track_id": "3kuiTWMiDhkMLQbLG160bM",
+    "genre": "Israeli Pop",
+    "energy": 0.609,
+    "danceability": 0.621,
+    "tempo": 92.0,
+    "valence": 0.552,
+    "acousticness": 0.282
+  },
+  {
+    "track_id": "6LhuZdisWyTcMm4ZtLlaB5",
+    "genre": "Israeli Pop",
+    "energy": 0.541,
+    "danceability": 0.663,
+    "tempo": 96.7,
+    "valence": 0.595,
+    "acousticness": 0.255
+  },
+  {
+    "track_id": "5FGZ7S2rqgXeqkPR2jyO1R",
+    "genre": "Israeli Pop",
+    "energy": 0.696,
+    "danceability": 0.505,
+    "tempo": 98.5,
+    "valence": 0.406,
+    "acousticness": 0.309
+  },
+  {
+    "track_id": "0tqldrIhaskYRImTDWzf46",
+    "genre": "Israeli Pop",
+    "energy": 0.641,
+    "danceability": 0.539,
+    "tempo": 88.6,
+    "valence": 0.431,
+    "acousticness": 0.333
+  },
+  {
+    "track_id": "2dpe4tyuC0d9ofnOlCMFpC",
+    "genre": "Israeli Pop",
+    "energy": 0.512,
+    "danceability": 0.688,
+    "tempo": 91.6,
+    "valence": 0.688,
+    "acousticness": 0.294
+  },
+  {
+    "track_id": "1Mng0w0rU3YCbKIUvWBt66",
+    "genre": "Israeli Pop",
+    "energy": 0.606,
+    "danceability": 0.6,
+    "tempo": 86.6,
+    "valence": 0.405,
+    "acousticness": 0.313
+  },
+  {
+    "track_id": "5ta3lDTbDDHFKhghYkos6d",
+    "genre": "Israeli Pop",
+    "energy": 0.691,
+    "danceability": 0.507,
+    "tempo": 91.8,
+    "valence": 0.622,
+    "acousticness": 0.368
+  },
+  {
+    "track_id": "68wjbLyOqFKreAfCQKblGO",
+    "genre": "Israeli Pop",
+    "energy": 0.682,
+    "danceability": 0.588,
+    "tempo": 87.9,
+    "valence": 0.656,
+    "acousticness": 0.228
+  },
+  {
+    "track_id": "5SCQGwucVoomjrSNOiG2Oo",
+    "genre": "Israeli Pop",
+    "energy": 0.636,
+    "danceability": 0.503,
+    "tempo": 90.7,
+    "valence": 0.632,
+    "acousticness": 0.324
+  },
+  {
+    "track_id": "0sPmEKe3oBtyrf4Ukfgdt0",
+    "genre": "Israeli Pop",
+    "energy": 0.623,
+    "danceability": 0.57,
+    "tempo": 100.4,
+    "valence": 0.525,
+    "acousticness": 0.308
+  },
+  {
+    "track_id": "4osXldskNRjqEiWkxJkUJB",
+    "genre": "Israeli Pop",
+    "energy": 0.565,
+    "danceability": 0.578,
+    "tempo": 95.3,
+    "valence": 0.661,
+    "acousticness": 0.344
+  },
+  {
+    "track_id": "4NUDDwYqC4zujWgZvhy8Os",
+    "genre": "Israeli Pop",
+    "energy": 0.606,
+    "danceability": 0.531,
+    "tempo": 86.3,
+    "valence": 0.614,
+    "acousticness": 0.369
+  }
+]
